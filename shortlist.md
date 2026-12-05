@@ -1,18 +1,26 @@
 # Design job shortlist
 
-| Company | Role | Location | Required experience | Open status |
-| --- | --- | --- | --- | --- |
-| Esko | [User Experience Designer I](<https://veralto.wd1.myworkdayjobs.com/eskojobs/job/Bangalore-Karnataka-India/User-Experience-Designer-I_R10269599>) | Bengaluru | 1–3 years | Verified open |
-| Zebra Technologies | [UX Designer, Professional I](<https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/UX-Designer--Professional-I_JR103954>) | Bengaluru | 1–3 years | Verified open |
-| Lokal | [Product Designer, Lokal Jobs](<https://apply.workable.com/lokal-app/j/21CB4A80F0/>) | Bengaluru, on-site | 1–3 years | Verified open |
-| KNR | [UI/UX Designer](<https://www.knrint.com/careers/ui-ux-designer>) | Bengaluru, hybrid | 2+ years in requirements. Summary says 1–3 years. | Verified open |
-| Runable | [Product Designer](<https://runable.com/careers/product-designer>) | Bengaluru, on-site | No fixed years. Shipped work and production UI coding required. | Verified open |
-| AiPrise | [Product Designer II](<https://jobs.ashbyhq.com/aiprise/8b61b339-a456-4f33-9970-19a69caa0db4>) | Bengaluru | 3+ years with shipped features or workflows | Verified open |
-| 99px | [UI/UX Designer](<https://www.99px.in/careers/ui-ux-designer>) | Pune / remote | 1–3 years on shipped products | Verified open |
-| Wolffkraft | [UX Designer](<https://www.wolffkraft.com/jointhepack>) | Bengaluru, in studio | 1–2 years | Unconfirmed |
-| Target | [UX Designer](<https://indiajobs.target.com/job/bengaluru/ux-designer/34386/104094205216>) | Bengaluru, Manyata Embassy Business Park | 1+ years or equivalent experience | Verified open |
-| Smartsheet | [Product Designer I](<https://job-boards.greenhouse.io/smartsheet/jobs/8441353>) | Bengaluru, hybrid | 2+ years designing digital products | Verified open |
-| Decathlon India | [Digital Product Designer](<https://joinus.decathlon.in/en/annonce/4642037-digital-product-designer-562157-bengaluru>) | Bengaluru, on-site / hybrid | 3–6 years in the job description. Header says at least 2 years. | Verified open |
-| Smartsheet | [Product Designer II](<https://job-boards.greenhouse.io/smartsheet/jobs/8441388>) | Bengaluru, hybrid | 4+ years designing complex data-driven applications | Verified open |
-| Fluxr Works | [UI/UX Designer](<https://www.fluxrworks.com/careers>) | Bengaluru, remote / hybrid | 1–4 years in digital product UI/UX | Unconfirmed |
-| CodeMirror | [UI/UX Designer](<https://www.codemirror.in/careers>) | Pune | 1–3 years | Unconfirmed |
+| Company | Role | Location | Required experience | Open status | Hiring post |
+| --- | --- | --- | --- | --- | --- |
+| Esko | [User Experience Designer I](<https://veralto.wd1.myworkdayjobs.com/eskojobs/job/Bangalore-Karnataka-India/User-Experience-Designer-I_R10269599>) | Bengaluru | 1–3 years | Verified open |  |
+| Zebra Technologies | [UX Designer, Professional I](<https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/UX-Designer--Professional-I_JR103954>) | Bengaluru | 1–3 years | Verified open |  |
+| Lokal | [Product Designer, Lokal Jobs](<https://apply.workable.com/lokal-app/j/21CB4A80F0/>) | Bengaluru, on-site | 1–3 years | Verified open |  |
+| KNR | [UI/UX Designer](<https://www.knrint.com/careers/ui-ux-designer>) | Bengaluru, hybrid | 2+ years in requirements. Summary says 1–3 years. | Verified open |  |
+| Runable | [Product Designer](<https://runable.com/careers/product-designer>) | Bengaluru, on-site | No fixed years. Shipped work and production UI coding required. | Verified open |  |
+| AiPrise | [Product Designer II](<https://jobs.ashbyhq.com/aiprise/8b61b339-a456-4f33-9970-19a69caa0db4>) | Bengaluru | 3+ years with shipped features or workflows | Verified open |  |
+| 99px | [UI/UX Designer](<https://www.99px.in/careers/ui-ux-designer>) | Pune / remote | 1–3 years on shipped products | Verified open |  |
+| Wolffkraft | [UX Designer](<https://www.wolffkraft.com/jointhepack>) | Bengaluru, in studio | 1–2 years | Unconfirmed |  |
+| Target | [UX Designer](<https://indiajobs.target.com/job/bengaluru/ux-designer/34386/104094205216>) | Bengaluru, Manyata Embassy Business Park | 1+ years or equivalent experience | Verified open |  |
+| Smartsheet | [Product Designer I](<https://job-boards.greenhouse.io/smartsheet/jobs/8441353>) | Bengaluru, hybrid | 2+ years designing digital products | Verified open |  |
+| Decathlon India | [Digital Product Designer](<https://joinus.decathlon.in/en/annonce/4642037-digital-product-designer-562157-bengaluru>) | Bengaluru, on-site / hybrid | 3–6 years in the job description. Header says at least 2 years. | Verified open |  |
+| Smartsheet | [Product Designer II](<https://job-boards.greenhouse.io/smartsheet/jobs/8441388>) | Bengaluru, hybrid | 4+ years designing complex data-driven applications | Verified open |  |
+| Fluxr Works | [UI/UX Designer](<https://www.fluxrworks.com/careers>) | Bengaluru, remote / hybrid | 1–4 years in digital product UI/UX | Unconfirmed |  |
+| CodeMirror | [UI/UX Designer](<https://www.codemirror.in/careers>) | Pune | 1–3 years | Unconfirmed |  |
+| Credit Saison India | [Associate Product Designer 2](<https://creditsaisonin-talent.freshteam.com/jobs/ECB69yWt6V6B/associate-product-designer-2>) | Bengaluru, hybrid | 1–2 years in product or UX design | Verified open | [LinkedIn post](<https://www.linkedin.com/posts/harkirat-singh-hello_hiring-for-associate-product-designer-2-for-activity-7354494425961549827-l3CH>) |
+| CRED | [Product Design](<https://jobs.lever.co/cred/70783f5e-1264-4149-b165-bd3b72854da8>) | Bengaluru, on-site | 1–5 years in product design | Verified open |  |
+| Vaanara Infotech | [UI/UX Product Designer](<https://www.vaanarainfotech.com/career-detail.php?slug=designer>) | Bengaluru, hybrid or remote | 2–5 years, with 2+ years required | Verified open |  |
+| UFTech | [Junior UX Designer](<https://uftech.in/jobs/uft-1120>) | Bengaluru | 2–5 years and a B.Des or M.Des | Verified open |  |
+| Lollypop Design Studio | [Mid Level Product Designer](<https://lollypop.design/careers/mid-level-product-designer-bengaluru/>) | Bengaluru | 3–5 years | Verified open |  |
+| OutFindr | [Product Designer (UI/UX)](<https://www.outfindr.co/careers/product-designer/>) | Pune, on-site | 2+ years designing shipped consumer products | Verified open |  |
+| Just Education | [Product Designer (UI / UX)](<https://justeducation.in/careers/product-designer-ui-ux>) | Remote within India | 2+ years in consumer product design or edtech | Verified open |  |
+| Pixster Studio | [Product Designer (0–1 years)](<https://www.pixsterstudio.com/jobs-opening/jr-product-designer>) | Ahmedabad, on-site | 1+ years in requirements. Internships count. | Verified open |  |
