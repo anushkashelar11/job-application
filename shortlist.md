@@ -1,7 +1,5 @@
 # Design job shortlist
 
-Last sweep: 04 December 2026
-
 | Company | Role | Location | Required experience | Open status |
 | --- | --- | --- | --- | --- |
 | Esko | [User Experience Designer I](<https://veralto.wd1.myworkdayjobs.com/eskojobs/job/Bangalore-Karnataka-India/User-Experience-Designer-I_R10269599>) | Bengaluru | 1–3 years | Verified open |
