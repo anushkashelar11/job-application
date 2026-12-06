@@ -24,3 +24,19 @@
 | OutFindr | [Product Designer (UI/UX)](<https://www.outfindr.co/careers/product-designer/>) | Pune, on-site | 2+ years designing shipped consumer products | Verified open |  |
 | Just Education | [Product Designer (UI / UX)](<https://justeducation.in/careers/product-designer-ui-ux>) | Remote within India | 2+ years in consumer product design or edtech | Verified open |  |
 | Pixster Studio | [Product Designer (0–1 years)](<https://www.pixsterstudio.com/jobs-opening/jr-product-designer>) | Ahmedabad, on-site | 1+ years in requirements. Internships count. | Verified open |  |
+| Zxyloo | [UI/UX Designer](<https://www.zxyloo.com/careers>) | Bengaluru, Karnataka | 0-3 Years. Any Degree. | Verified open |  |
+| Wonksknow Technologies India | [UI/UX Designer](<https://vinterview.ai/wonksknowindia/view_job_description?job_id=628364b418f3638ee1af5e43>) | Bengaluru, Karnataka (work from home) | 0-2 YEARS. The requirements section also states “2 years of experience using UI/UX in products that have been launched.” | Verified open |  |
+| Different | [UX Designer](<https://ats.rippling.com/differentai/jobs/ec0bd627-3bab-43e0-9604-ffd792dd7ee6>) | Bengaluru, Karnataka (on-site) | 2–5 years designing digital products that shipped and were used by real customers. | Verified open |  |
+| Meesho | [Product Designer II (Kirana Club)](<https://jobs.lever.co/meesho/15cbdb02-e678-462b-b3ac-d70f48144eb8>) | Bengaluru, Karnataka (on-site) | 4+ years of product design experience with strong UX, interaction design, and visual design fundamentals. 0→1 experience is a must. | Verified open |  |
+| Alaan | [Product Designer](<https://careers.kula.ai/alaan/64399-product-designer>) | Bengaluru, Karnataka, India | 2+ years of full-time product design experience. | Verified open |  |
+| BNQ InTech | [UI / UX Designer](<https://bnqintech.com/careers?job=ui-ux-designer>) | Pune Development Center, Pune, Maharashtra, India | 1 – 3 years | Verified open |  |
+| Infynod Tech | [UI/UX Designer](<https://www.infynod.com/careers>) | Pune, Maharashtra, India | 1–3 years | Verified open |  |
+| InnoServ Digital | [UI/UX Designer](<https://www.innoservdigital.com/careers/>) | Pune, Maharashtra, India | 2 - 4 Years | Verified open |  |
+| UniAthena | [Junior UI/UX Designer](<https://uniathena.keka.com/careers/jobdetails/98659>) | Pune, Maharashtra, India | 0–2 years of relevant experience in UI/UX or product design. | Verified open |  |
+| Amazon | [UX Designer, Amazon Customer Service](<https://www.amazon.jobs/en/jobs/10618912/ux-designer-amazon-customer-service>) | Hyderabad, Telangana, India | 3+ years of design experience | Verified open |  |
+| Amazon | [UX Designer, Cross Border Seller Experience](<https://amazon.jobs/en/jobs/10619796/ux-designer-cross-border-seller-experience>) | Bengaluru, Karnataka, India | 3+ years of design experience. 4+ years of UX designer or interaction designer experience. | Verified open |  |
+| Tempest Advertising | [Junior UI/UX Designer](<https://www.tempestadvertising.com/currentopenings/junior-ui-ux-designer-hyd/>) | Hyderabad, India (on-site) | 2–3 years of hands-on experience in UI/UX design (agency or product company experience preferred). | Verified open |  |
+| Tizora | [UI/UX Designer](<https://www.tizora.ai/company/careers/ui-ux-designer>) | Ahmedabad, India | 2–3 years of experience | Verified open |  |
+| Adytech Solutions | [UI/UX Designer](<https://adytechsolutions.com/careers/ui-ux-designer>) | India (hybrid) | 2+ years designing web and/or mobile products | Verified open |  |
+| Webtunix AI | [UI/UX Designer](<https://www.webtunix.com/careers/ui-ux-designer>) | Mohali, India (on-site) | 2+ years experience | Verified open |  |
+| Helix Human Capital | [UI/UX Designer](<https://www.helixhumancapital.in/careers/ui-ux-designer>) | Delhi NCR, India (hybrid) | Three or more years product design for web applications | Verified open |  |
