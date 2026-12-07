@@ -40,3 +40,20 @@
 | Adytech Solutions | [UI/UX Designer](<https://adytechsolutions.com/careers/ui-ux-designer>) | India (hybrid) | 2+ years designing web and/or mobile products | Verified open |  |
 | Webtunix AI | [UI/UX Designer](<https://www.webtunix.com/careers/ui-ux-designer>) | Mohali, India (on-site) | 2+ years experience | Verified open |  |
 | Helix Human Capital | [UI/UX Designer](<https://www.helixhumancapital.in/careers/ui-ux-designer>) | Delhi NCR, India (hybrid) | Three or more years product design for web applications | Verified open |  |
+| OriginUX Studio | [Asst. UI UX Designer](<https://www.originux.com/resources/careers/asst-ui-ux-designer/>) | Bengaluru, Karnataka, India (studio location) | Min. of 2 years of relevant experience | Unconfirmed |  |
+| Decode Age | [UI/UX Designer](<https://decodeage.com/pages/career-page>) | Bengaluru, Karnataka, India | 2-4 years | Unconfirmed |  |
+| Appriffy | [UI/UX Product Designer](<https://appriffy.com/careers.php>) | Remote | 2+ years of experience in UI/UX design for web and mobile applications. | Verified open |  |
+| OriginUX Studio | [Product Designer](<https://www.originux.com/resources/careers/product-designer/>) | Bengaluru, Karnataka, India (studio location) | Min. of 3 years of experience with UI design with a minimum of 10 live projects created so far | Unconfirmed |  |
+| Velnora Tech | [UI/UX Designer](<https://velnora.tech/careers>) | Pune, Maharashtra, India (hybrid) | 1–3 years | Verified open |  |
+| Goolk AI | [Product Designer](<https://www.goolkai.com/careers/product-designer>) | Bengaluru, Karnataka, India / Remote (India) | 3+ years of product design with a portfolio showing complex workflows | Verified open |  |
+| ProIndieTech | [UI/UX Designer](<https://proindietech.com/careers>) | Remote (Pune-based employer) | Not stated | Verified open |  |
+| India Health Link | [UI/UX Designer : WFO &#124; Chennai](<https://ihl.keka.com/careers/jobdetails/149177>) | Chennai, Tamil Nadu, India (on-site) | Not stated | Verified open |  |
+| VoiceLap | [Product Designer — AI &amp; Voice Experiences](<https://voicelap.com/careers/product-designer-ai-voice/>) | Remote within India | 1–3 years | Verified open |  |
+| Dhebe Digitals | [Product UI/UX Designer](<https://www.dhebe.com/careers/product-ui-ux-designer/>) | Remote within India | Experience designing responsive products and reusable components. | Verified open |  |
+| JobSpri | [UI/UX Designer (Product Design)](<https://www.jobspri.com/careers/uiux-designer-product-design-07-dec-2026>) | Kurla, Mumbai, Maharashtra, India (hybrid) | 3-6 years. 3+ years of product design for web and mobile. | Verified open |  |
+| AgentNeura | [UI/UX &amp; Product Designer](<https://agentneura.com/careers/product-designer/>) | Remote within India | Not stated | Verified open |  |
+| 361 Degrees Marketing | [Junior UI/UX Designer](<https://361degreesmarketing.com/career/junior-ui-ux-designer/>) | Ahmedabad, Gujarat, India | Not stated | Verified open |  |
+| Pixlogix Infotech Pvt. Ltd. | [UI/UX Designer](<https://www.pixlogix.com/careers/ui-ux-designer/>) | Ahmedabad, Gujarat, India | 0 to 1 Year | Verified open |  |
+| iQud Informatics | [UI/UX Designer](<https://iqudinformatics.com/career/jobs/ui-ux-designer/>) | GIFT City, Gandhinagar, Gujarat, India (on-site) | 2–4 years of experience in UI/UX design for digital products. | Verified open |  |
+| Vaelix | [UI/UX Designer](<https://www.vaelix.in/careers/ui-ux-designer>) | Remote within India | Not stated | Verified open |  |
+| UFTECH | [UI/UX Designer (Web &amp; Mobile)](<https://uftech.in/jobs/uft-1229>) | Bengaluru, Hyderabad, or Pune, India (on-site) | 4+ years of UI/UX design experience | Verified open |  |
