@@ -67,3 +67,16 @@
 | Simplehuman | [Product Designer (UX/UI)](<https://cmdk.email/careers/>) | Mumbai, Maharashtra, India | 3+ years of experience as a UX / UI / Product Designer (ideally in SaaS, extensions, or productivity tools) | Verified open |  |
 | Bergs &amp; Mark | [UI/UX Designer](<https://www.bergsandmark.in/careers/ui-ux-designer>) | Remote / Bengaluru, India | 2+ years | Verified open |  |
 | Neutrinos | [UI/UX Designer](<https://neutrinos.keka.com/careers/jobdetails/48308>) | Bangalore, India (on-site) | 3+ years of proven experience as a UI/UX/Product Designer working on digital products or platforms. | Verified open |  |
+| ALTRD | [Junior Product Designer (UX/UI)](<https://careers.altrdtech.com/junior-product-designer>) | Bengaluru, Karnataka, India | 0 to 2 years. Someone with one to two years at a product company, or a fresh graduate with one or two strong product design internships, is ideal. | Unconfirmed |  |
+| HEAPS | [Product Designer](<https://ind.heaps.ai/careers/>) | Bengaluru or Hyderabad, India | Minimum of 4 years of direct experience in product design. | Unconfirmed |  |
+| 99px | [Product Designer](<https://www.99px.in/careers/product-designer>) | Pune, Maharashtra / Remote | 2+ years designing shipped digital products | Verified open |  |
+| Smiths Detection | [UI/UX Designer](<https://www.smithsdetection.com/careers/job-search-results/uiux-designer-744000165629634/>) | Bengaluru, Karnataka | Proven experience (2-5 years) in UI/UX design for digital products, web applications, or software platforms. | Verified open |  |
+| JoVE | [UX Designer](<https://apply.workable.com/jove/j/0F4BDD5A4A/>) | Remote in India, with Bengaluru and Delhi listed | 3 to 5 years of experience in UX design, preferably product experience in SaaS or complex digital products. | Verified open |  |
+| Setuware Technologies | [UI/UX Designer](<https://setuware.in/careers/ui-ux-designer>) | Gurugram, India (hybrid) | 2–4 years designing websites or apps that have launched. | Verified open |  |
+| Devon Technologies | [UI/UX Designer](<https://www.devontech.in/careers/ui-ux-designer>) | Hyderabad, India | 2–5 years | Verified open |  |
+| Verkada | [Product Designer](<https://job-boards.greenhouse.io/verkada/jobs/5193888007>) | San Mateo, California, United States | 3+ years of product design or mobile product design experience | Verified open |  |
+| Cactus IT Services | [UI/UX Product Designer](<https://cactusitservices.com/careers/ui-ux-product-designer/>) | Thane, Maharashtra, India (hybrid) | 2-4 Years | Verified open |  |
+| Ezyschooling | [Product Designer](<https://ezyschooling.com/careers/product-designer-uiux>) | Delhi, India | 2-4 Years. The detailed requirement is at least 2.5 to 3 years as a Product Designer or UI/UX Designer in a B2C or consumer-facing industry. | Verified open |  |
+| Wayam AI | [Product Designer, Human-in-the-Loop](<https://www.wayam.ai/careers/product-designer-human-in-the-loop>) | Bengaluru, Karnataka, India | Not stated | Verified open |  |
+| BANIN | [Product Designer](<https://www.banin.in/careers>) | Bengaluru, Karnataka, India (hybrid) or remote within India | Not stated | Unconfirmed |  |
+| Redlio Labs | [UI/UX Designer](<https://redliolabs.com/careers/ui-ux-designer>) | Ahmedabad, Gujarat, India | 3+ years, with a minimum of 3 years designing digital products. | Verified open |  |
