@@ -80,3 +80,14 @@
 | Wayam AI | [Product Designer, Human-in-the-Loop](<https://www.wayam.ai/careers/product-designer-human-in-the-loop>) | Bengaluru, Karnataka, India | Not stated | Verified open |  |
 | BANIN | [Product Designer](<https://www.banin.in/careers>) | Bengaluru, Karnataka, India (hybrid) or remote within India | Not stated | Unconfirmed |  |
 | Redlio Labs | [UI/UX Designer](<https://redliolabs.com/careers/ui-ux-designer>) | Ahmedabad, Gujarat, India | 3+ years, with a minimum of 3 years designing digital products. | Verified open |  |
+| Verificient Technologies | [UX Designer](<https://verificient.com/careers/>) | Pune, Maharashtra | 2 or more years | Unconfirmed |  |
+| Frep | [UI/UX Designer](<https://www.frep.ai/careers/ui-ux-designer>) | Aundh, Pune, Maharashtra | 3–5 years of UI/UX or product design experience. | Verified open |  |
+| Arbaan | [UI/UX Designer](<https://arbaan.com/careers/ui-ux-designer/>) | Chennai, India | 1 to 2 years of experience in designing | Verified open |  |
+| GwayERP | [UI/UX Designer](<https://www.gwayerp.com/careers/view/3>) | Chennai, India | Minimum 1 Year | Unconfirmed |  |
+| KeeMakr AI | [AI Product Designer](<https://hr-kee.vercel.app/jd/ai-product-designer>) | Mumbai, India (on-site) | 3+ years of experience in product or UI/UX design, with a portfolio of products that shipped | Verified open |  |
+| Act | [AI Phone - Product Designer](<https://jobs.ashbyhq.com/actcareers/f30d94ed-78f7-4778-a3fd-68159b33aac8>) | Remote, India | Strong product / interaction design experience. Experience designing mobile applications or complex user workflows. | Verified open |  |
+| RGB Web Tech | [Junior UI UX Designer](<https://www.rgbwebtech.com/career/page/junior-ui-ux-designer>) | Chandigarh, India | A minimum duration of 6 months is mandatory. | Verified open |  |
+| Electrifex | [Junior UI/UX Designer](<https://talents.electrifex.com/>) | Not stated | Fresher | Unconfirmed |  |
+| ToolNests | [UI/UX Designer](<https://toolnests.in/careers/ui-ux-designer>) | Mumbai, India (hybrid) | 2–4 years | Verified open |  |
+| Otrix India Tech | [UI/UX Designer](<https://otrixindia.com/careers?role=ui-ux-designer>) | Remote / Dewas, India | 2–4 years | Verified open |  |
+| Contxt.io | [UI/UX Designer](<https://jobs.smartrecruiters.com/contxtio/743999807693278-ui-ux-designer>) | Bengaluru, Karnataka, India | 2+ years experience as a problem solver | Verified open |  |
