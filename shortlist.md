@@ -57,3 +57,13 @@
 | iQud Informatics | [UI/UX Designer](<https://iqudinformatics.com/career/jobs/ui-ux-designer/>) | GIFT City, Gandhinagar, Gujarat, India (on-site) | 2–4 years of experience in UI/UX design for digital products. | Verified open |  |
 | Vaelix | [UI/UX Designer](<https://www.vaelix.in/careers/ui-ux-designer>) | Remote within India | Not stated | Verified open |  |
 | UFTECH | [UI/UX Designer (Web &amp; Mobile)](<https://uftech.in/jobs/uft-1229>) | Bengaluru, Hyderabad, or Pune, India (on-site) | 4+ years of UI/UX design experience | Verified open |  |
+| Kerdos Infrasoft | [UI/UX Designer](<https://careers.kerdos.in/jobs/ui-ux-designer/>) | Bengaluru, India (on-site) | 1+ years of UI/UX design experience | Verified open |  |
+| peopleHum | [UI/UX Designer](<https://www.peoplehum.com/peoplehum-jobs/ui-ux-designer>) | Bangalore, India | 1-3 years | Verified open |  |
+| Isomorph AI | [Founding Product Designer](<https://isomorph.ai/careers/founding-product-designer/>) | Bangalore, India (in person) | Not stated | Verified open |  |
+| JustJi | [UI/UX Designer (1–2 Years Experience)](<https://justji.com/careers/pune/ui-ux-designer-1-2-years>) | Pune, Maharashtra | 1–2 years | Verified open |  |
+| Cambly | [Product Designer (China Team) &#124; India (Remote)](<https://jobs.ashbyhq.com/Cambly/fb0b54fc-60b2-4fba-b4e8-b921edf8b48d/>) | Bengaluru, Karnataka (remote within India) | 5+ years of product design experience and a strong portfolio of shipped work | Verified open |  |
+| ZeroMoblt | [Product Designer](<https://www.zeromoblt.com/careers/zmj-005>) | Hyderabad, Telangana, India | Not stated | Verified open |  |
+| mRova | [UI/UX Designer](<https://www.mrova.rocks/careers>) | Remote, India | 3+ years of UI/UX design experience | Verified open |  |
+| Simplehuman | [Product Designer (UX/UI)](<https://cmdk.email/careers/>) | Mumbai, Maharashtra, India | 3+ years of experience as a UX / UI / Product Designer (ideally in SaaS, extensions, or productivity tools) | Verified open |  |
+| Bergs &amp; Mark | [UI/UX Designer](<https://www.bergsandmark.in/careers/ui-ux-designer>) | Remote / Bengaluru, India | 2+ years | Verified open |  |
+| Neutrinos | [UI/UX Designer](<https://neutrinos.keka.com/careers/jobdetails/48308>) | Bangalore, India (on-site) | 3+ years of proven experience as a UI/UX/Product Designer working on digital products or platforms. | Verified open |  |
