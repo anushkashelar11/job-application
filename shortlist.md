@@ -101,3 +101,8 @@
 | Workforce Next | [UI/UX Designer](<https://wfnext.com/careers/ui-ux-designer/>) | Remote, India | 2-5 years | Verified open |  |
 | BJAK | [Product Designer (UI/UX)](<https://jobs.ashbyhq.com/bjakcareer/5fec0d01-c1bf-47b3-880d-640d0fbbf216/>) | Remote, India | 3+ years of experience designing digital products. | Verified open |  |
 | NotifyStudio | [Product Designer](<https://notifystudio.com/careers/product-designer/>) | Remote, India | 3+ years | Verified open |  |
+| Unico Connect | [UI/UX Designer](<https://unicoconnect.com/careers/ui-ux-designer>) | Mumbai, India (on-site) | 1-3 years of UI/UX design experience on SaaS, mobile, or web products | Unconfirmed |  |
+| GSSPEC | [User Experience Designer](<https://gsspec.com/careers/user-experience-designer/>) | Hyderabad, India | 1–5 years preferred. Freshers with strong portfolios or formal UX training are welcome. | Unconfirmed |  |
+| Peacock India | [UI/UX Designer](<https://www.peacockindia.com/careers>) | Chennai, India / Remote | 2–5 years | Unconfirmed |  |
+| Estackly | [Product Designer](<https://estackly.com/careers/product-designer>) | Remote, India | Not stated | Verified open |  |
+| Cynet Corp | [Product Designer (UX Focus)](<https://apply.workable.com/cynet-corp/j/E80594E534>) | Dehradun, Uttarakhand, India (on-site) | 3–6 years of experience in UX Design, Product Design, or Interaction Design. Requires HCI, cognitive psychology, human-centred design, usability, information architecture, Figma, wireframing, prototyping, and experience designing web applications, dashboards, and complex business workflows. AI product experience is an advantage. | Verified open |  |
