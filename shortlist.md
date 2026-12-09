@@ -91,3 +91,13 @@
 | ToolNests | [UI/UX Designer](<https://toolnests.in/careers/ui-ux-designer>) | Mumbai, India (hybrid) | 2–4 years | Verified open |  |
 | Otrix India Tech | [UI/UX Designer](<https://otrixindia.com/careers?role=ui-ux-designer>) | Remote / Dewas, India | 2–4 years | Verified open |  |
 | Contxt.io | [UI/UX Designer](<https://jobs.smartrecruiters.com/contxtio/743999807693278-ui-ux-designer>) | Bengaluru, Karnataka, India | 2+ years experience as a problem solver | Verified open |  |
+| Potpie AI | [Product Designer](<https://binary.so/cWFO0Wo>) | Bengaluru, Karnataka, India | 3+ years of product design experience, including hands-on work on a SaaS product. | Unconfirmed |  |
+| Amazon | [UX Designer &#124; Amazon Now, Amazon Now](<https://www.amazon.jobs/en/jobs/10603991/ux-designer-amazon-now-amazon-now>) | Bengaluru, Karnataka, India | 3+ years of design experience | Unconfirmed |  |
+| NexGen Innovators (NexGi) | [UI/UX Designer (1-3 Years Experience)](<https://www.nexgi.com/careers/user-interface-ui-ux-designer-2-years-experience/>) | Delhi, India | 1-3 years of professional experience as a UI/UX Designer. | Verified open |  |
+| Termgrid | [Product Designer - Remote](<https://jobs.lever.co/termgrid/9ebc9b6d-d0c2-4821-ae7d-aa34e55831ad>) | Remote, India | 2 to 4 years of product design experience, with at least one shipped B2B, SaaS, or data-heavy web product | Verified open |  |
+| timeminsolutions | [Product Designer](<https://timeminsolutions.com/careers/product-designer>) | Chennai, India (hybrid) | 3-6 years | Verified open |  |
+| Freehand | [Product Designer](<https://jobs.ashbyhq.com/freehand/24bfd138-3d52-4c56-b093-eb9a7db29677/>) | Remote, India | Not stated | Verified open |  |
+| Trawex | [Junior UI/UX Designer](<https://trawex.com/junior-uxui-designer.php>) | Bengaluru, Karnataka, India | Fresher’s or few months experience in a similar role. | Unconfirmed |  |
+| Workforce Next | [UI/UX Designer](<https://wfnext.com/careers/ui-ux-designer/>) | Remote, India | 2-5 years | Verified open |  |
+| BJAK | [Product Designer (UI/UX)](<https://jobs.ashbyhq.com/bjakcareer/5fec0d01-c1bf-47b3-880d-640d0fbbf216/>) | Remote, India | 3+ years of experience designing digital products. | Verified open |  |
+| NotifyStudio | [Product Designer](<https://notifystudio.com/careers/product-designer/>) | Remote, India | 3+ years | Verified open |  |
