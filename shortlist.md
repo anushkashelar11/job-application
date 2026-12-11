@@ -130,3 +130,8 @@
 | Peepaal | [UI/UX Designer](<https://www.peepaal.in/careers/ui-ux-designer>) | India (remote-friendly) | 1–4 years | Verified open |  |
 | Winzone Softech | [Product Designer](<https://www.winzonesoftech.in/careers/product-designer>) | Chennai or Karaikudi, India, or remote | 3+ years designing SaaS or B2B products | Unconfirmed |  |
 | Clavix Technologies | [UI / UX Designer](<https://clavix.in/careers/ui-ux-designer>) | India (remote-first) | 4+ years of product design experience with shipped work in a portfolio. | Verified open |  |
+| Nexora Techno Soft | [UI/UX Designer](<https://nexoratechnosoft.com/careers/uiux-designer>) | Indore, India (on-site or hybrid) | 1–3 years | Verified open |  |
+| Axom Infotech | [UI/UX Designer](<https://www.axominfotech.in/careers>) | Indore, India (hybrid) | 2–4 years. Requirements specify 2+ years of product design experience (portfolio required). | Verified open |  |
+| Techizons | [UI/UX Designer](<https://www.techizons.com/careers/ui-ux-designer>) | Ahmedabad, India (hybrid) | 3+ years of product design experience for web and mobile | Verified open |  |
+| Weboraz | [UI/UX Designer](<https://www.weboraz.com/careers/ui-ux-designer>) | Remote, India | Not stated | Verified open |  |
+| Mayura Consultancy Services | [UX/UI Designer](<https://www.mayuraconsultancy.com/careers/ux-ui-designer-opening-mcs>) | Remote | minimum of 2 Years of relevant experience. Qualifications also state 1-2 years as a UX/UI Designer. | Verified open |  |
