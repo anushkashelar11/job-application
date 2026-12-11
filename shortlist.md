@@ -135,3 +135,8 @@
 | Techizons | [UI/UX Designer](<https://www.techizons.com/careers/ui-ux-designer>) | Ahmedabad, India (hybrid) | 3+ years of product design experience for web and mobile | Verified open |  |
 | Weboraz | [UI/UX Designer](<https://www.weboraz.com/careers/ui-ux-designer>) | Remote, India | Not stated | Verified open |  |
 | Mayura Consultancy Services | [UX/UI Designer](<https://www.mayuraconsultancy.com/careers/ux-ui-designer-opening-mcs>) | Remote | minimum of 2 Years of relevant experience. Qualifications also state 1-2 years as a UX/UI Designer. | Verified open |  |
+| DailyRounds / Marrow | [Product Designer](<https://daily-rounds.sensehq.com/careers/jobs/53609>) | Bengaluru, Karnataka, India | 2–3 years of hands-on product design experience | Verified open |  |
+| NetBramha Studios | [UX Designer](<https://netbramha.zohorecruit.in/jobs/Careers/29753000011857022/UX-Designer?source=CareerSite>) | Bengaluru, Karnataka, India | 2+ years of hands-on experience in product design with proven expertise in both UX and visual design. | Verified open |  |
+| SKLZ TECT | [UI/UX Designer](<https://sklztect.com/uiux-designer/>) | India-wide, relocation expected | 2–3 years of UI/UX design experience. | Verified open |  |
+| Weblink Solutions | [UI/UX Designer](<https://weblink.co.in/careers/ui-ux-designer/>) | Banjara Hills, Hyderabad, Telangana, India | 4+ years in UI/UX or product design with a portfolio to show it. | Verified open |  |
+| Tech Aventure | [UI/UX Designer](<https://techaventure.com/careers>) | Cherthala, Kerala | 1–3 years. A portfolio showcasing UI/UX work is mandatory. SaaS, eCommerce, or mobile-first design experience is a plus. | Verified open |  |
