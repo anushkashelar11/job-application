@@ -140,3 +140,11 @@
 | SKLZ TECT | [UI/UX Designer](<https://sklztect.com/uiux-designer/>) | India-wide, relocation expected | 2–3 years of UI/UX design experience. | Verified open |  |
 | Weblink Solutions | [UI/UX Designer](<https://weblink.co.in/careers/ui-ux-designer/>) | Banjara Hills, Hyderabad, Telangana, India | 4+ years in UI/UX or product design with a portfolio to show it. | Verified open |  |
 | Tech Aventure | [UI/UX Designer](<https://techaventure.com/careers>) | Cherthala, Kerala | 1–3 years. A portfolio showcasing UI/UX work is mandatory. SaaS, eCommerce, or mobile-first design experience is a plus. | Verified open |  |
+| Vonage | [UX Designer](<https://job-boards.greenhouse.io/vonage/jobs/8963586002>) | Bengaluru, India | 3+ years in UX design, with a portfolio showing range across platforms and growing ownership of complex problems. | Verified open |  |
+| EvoloTech Software | [UI/UX Designer (Web &amp; E-commerce)](<https://www.evolotech.com/careers/ui-ux-designer/>) | Pune (Kasba Peth), hybrid | 1–3 years | Verified open |  |
+| AFour Tech | [UI/UX Designer](<https://afourtech.hire.trakstar.com/jobs/fk062k5/>) | Pune, Maharashtra, India | Relevant Experience: 2-5 years | Verified open |  |
+| Ungrammary | [Associate UX/UI Designer](<https://club.ungrammary.com/jobs/associate-ux%2Fui-designer>) | Mumbai, Maharashtra, India (hybrid) | 1–2 years of experience in UX/UI design, ideally in a design agency or tech product company. | Verified open |  |
+| APPSeCONNECT | [Product Designer (AI-Native)](<https://www.appseconnect.com/careers>) | Newtown, Kolkata, West Bengal, India (on-site) | 3–5 years of product design / UX experience, ideally in SaaS or product companies. | Unconfirmed |  |
+| V-Creations Design Studio | [UI &amp; UX Designer](<https://www.vcreations.in/careers/ui-ux-designer-vadodara/>) | Vadodara, Gujarat, India (on-site) | 2–4 years of UI/UX experience with websites or apps | Verified open |  |
+| Thumbmunkeys | [UI/UX Designer](<https://www.thumbmunkeys.com/careers/ui-ux-designer>) | Gurugram, India | A minimum of 2-3 years of experience in UI/UX design | Unconfirmed |  |
+| Vage Digital Venture | [UI/UX Designer](<https://vage.in/job/ui-ux-designer-bengaluru-715010>) | Indiranagar, Bengaluru, India (hybrid) | 3+ years designing web or mobile products | Verified open |  |
