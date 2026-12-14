@@ -148,3 +148,8 @@
 | V-Creations Design Studio | [UI &amp; UX Designer](<https://www.vcreations.in/careers/ui-ux-designer-vadodara/>) | Vadodara, Gujarat, India (on-site) | 2–4 years of UI/UX experience with websites or apps | Verified open |  |
 | Thumbmunkeys | [UI/UX Designer](<https://www.thumbmunkeys.com/careers/ui-ux-designer>) | Gurugram, India | A minimum of 2-3 years of experience in UI/UX design | Unconfirmed |  |
 | Vage Digital Venture | [UI/UX Designer](<https://vage.in/job/ui-ux-designer-bengaluru-715010>) | Indiranagar, Bengaluru, India (hybrid) | 3+ years designing web or mobile products | Verified open |  |
+| Leadrat | [Product Designer](<https://jobs.pyjamahr.com/leadrat/product-designer-1>) | Bengaluru, Karnataka, India (in-office) | 1 - 3 years | Unconfirmed |  |
+| Webmoon Technologies | [UI/UX Designer](<https://webmoon.co.in/careers.html>) | Bangalore, India (on-site) | 2–4 years of UI/UX design experience | Verified open |  |
+| InXiteOut | [UI/UX Designer](<https://inxiteout.keka.com/careers/jobdetails/94476>) | Bengaluru, Karnataka | 3–6 years of UI/UX or Product Design experience | Verified open |  |
+| Webority Technologies | [UI/UX Designer](<https://www.webority.com/company/careers/uiux-designer>) | Gurugram, Haryana, India | 1–2 years in UI/UX design with a strong portfolio showcasing web and mobile projects. | Verified open |  |
+| Ezovion | [UI/UX Designer](<https://ezovion.com/jobs/ui-ux-designer/>) | Chennai, Tamil Nadu, India | 1–2 years overall. The listing also requires 1+ years as a front-end developer and 1+ years as a UI/UX designer. | Unconfirmed |  |
