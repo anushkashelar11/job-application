@@ -153,3 +153,4 @@
 | InXiteOut | [UI/UX Designer](<https://inxiteout.keka.com/careers/jobdetails/94476>) | Bengaluru, Karnataka | 3–6 years of UI/UX or Product Design experience | Verified open |  |
 | Webority Technologies | [UI/UX Designer](<https://www.webority.com/company/careers/uiux-designer>) | Gurugram, Haryana, India | 1–2 years in UI/UX design with a strong portfolio showcasing web and mobile projects. | Verified open |  |
 | Ezovion | [UI/UX Designer](<https://ezovion.com/jobs/ui-ux-designer/>) | Chennai, Tamil Nadu, India | 1–2 years overall. The listing also requires 1+ years as a front-end developer and 1+ years as a UI/UX designer. | Unconfirmed |  |
+| Sii | [UX/UI Designer](<https://sii.pl/en/job-ads/id/38925/ux-ui-designer/>) | Pune, Maharashtra, India (remote) | Minimum of 4 years of experience in UX/UI design. | Unconfirmed |  |
