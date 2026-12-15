@@ -157,3 +157,9 @@
 | ZakApps | [UI/UX Designer](<https://www.zakapps.com/careers.html>) | Chennai, Tamil Nadu, India | Eligibility: 1+ years. The requirements also specify 2–3 years of professional experience in graphic/digital design. | Unconfirmed |  |
 | Signmozo | [UI/UX Designer](<https://signmozo.com/careers>) | Remote, India | 2+ years | Verified open |  |
 | Instead | [Product Designer](<https://job-boards.greenhouse.io/instead/jobs/6654481003>) | Bengaluru, Karnataka, India | 2+ years of experience in Product Design, UI, or a related visual design field | Verified open |  |
+| BSBSoft | [UI/UX Designer](<https://www.bsbsoft.com/careers/ui-ux-designer>) | Remote, India | Mid-level (2-4 yrs). Minimum 2 years of experience in UI/UX design for web or mobile applications. | Verified open |  |
+| Rentesy | [UI/UX Designer](<https://www.rentesy.com/careers/ui-ux-designer>) | India or Remote (US/UK) | 2+ years designing shipped web products, ideally SaaS. | Verified open |  |
+| Gyan Suite | [UI/UX Designer](<https://gyansuite.in/careers.php>) | Remote, India | 2–4 years | Verified open |  |
+| NirmaanCode | [UI/UX Designer (Figma)](<https://www.nirmaancode.com/careers/ui-ux-designer-figma-part-time>) | Remote, India | Not stated | Verified open |  |
+| Oscillion Software | [UI/UX Designer](<https://oscillionsoftware.com/careers>) | Jaipur, India / Remote | 2–4 years | Verified open |  |
+| Intelspire | [UI/UX Designer](<https://intelspire.net/jobs/ui-ux-designer/>) | Ahmedabad, India | Proven work experience as a UI/UX Designer or similar role | Unconfirmed |  |
