@@ -163,3 +163,11 @@
 | NirmaanCode | [UI/UX Designer (Figma)](<https://www.nirmaancode.com/careers/ui-ux-designer-figma-part-time>) | Remote, India | Not stated | Verified open |  |
 | Oscillion Software | [UI/UX Designer](<https://oscillionsoftware.com/careers>) | Jaipur, India / Remote | 2–4 years | Verified open |  |
 | Intelspire | [UI/UX Designer](<https://intelspire.net/jobs/ui-ux-designer/>) | Ahmedabad, India | Proven work experience as a UI/UX Designer or similar role | Unconfirmed |  |
+| Blixty Services Pvt. Ltd. | [UI/UX Designer](<https://www.blixty.in/pages/Career.html>) | Remote / Indore, India | 1+ Years | Verified open |  |
+| Propix Technologies | [UI/UX Designer](<https://propixtechnologies.com/career>) | Surat / Remote, India | 1–3 years | Verified open |  |
+| GitsTechHub | [UI/UX Designer](<https://gitstechhub.com/careers.php>) | Jaipur, India | Not stated | Verified open |  |
+| Flagship Works | [UI/UX Designer](<https://www.flagshipworks.com/careers/>) | Bhubaneswar, India | Not stated | Verified open |  |
+| Cruxtab | [UI/UX Designer](<https://cruxtab.com/careers>) | Remote / Surat, India | 3+ years eCommerce or SaaS design experience | Verified open |  |
+| Hubilo Softech Private Limited | [UI/UX Designer](<https://jobs.smartrecruiters.com/HubiloSoftechPrivateLimited/743999710812583-ui-ux-designer>) | Ahmedabad, Gujarat, India | 1-3 years of professional experience working in UI/UX design. | Verified open |  |
+| Narmadatech | [UI and UX Designer](<https://jobs.smartrecruiters.com/Narmadatech/743999659318596-ui-and-ux-designer>) | Indore, Madhya Pradesh, India | 1-3 years of experience. 1+ year of experience as an UI/UX designer, interaction designer or similar role. | Verified open |  |
+| HereNow | [UI / UX Designer](<https://herenow.hire.trakstar.com/jobs/fk0h2kw/>) | Bengaluru, Karnataka, India | The ideal candidate must have hands-on experience working as a UI/UX designer. | Verified open |  |
