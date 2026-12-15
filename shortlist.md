@@ -155,3 +155,5 @@
 | Ezovion | [UI/UX Designer](<https://ezovion.com/jobs/ui-ux-designer/>) | Chennai, Tamil Nadu, India | 1–2 years overall. The listing also requires 1+ years as a front-end developer and 1+ years as a UI/UX designer. | Unconfirmed |  |
 | Sii | [UX/UI Designer](<https://sii.pl/en/job-ads/id/38925/ux-ui-designer/>) | Pune, Maharashtra, India (remote) | Minimum of 4 years of experience in UX/UI design. | Unconfirmed |  |
 | ZakApps | [UI/UX Designer](<https://www.zakapps.com/careers.html>) | Chennai, Tamil Nadu, India | Eligibility: 1+ years. The requirements also specify 2–3 years of professional experience in graphic/digital design. | Unconfirmed |  |
+| Signmozo | [UI/UX Designer](<https://signmozo.com/careers>) | Remote, India | 2+ years | Verified open |  |
+| Instead | [Product Designer](<https://job-boards.greenhouse.io/instead/jobs/6654481003>) | Bengaluru, Karnataka, India | 2+ years of experience in Product Design, UI, or a related visual design field | Verified open |  |
