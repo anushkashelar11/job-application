@@ -176,3 +176,5 @@
 | Infiweb Technologies Private Limited | [UI/UX Designer](<https://jobs.smartrecruiters.com/InfiwebTechnologiesPrivateLimited/743999804710657-ui-ux-designer>) | Kolkata, West Bengal, India | Minimum of 1 year of working experience in creating mockup designs for websites, web applications and mobile applications. | Verified open |  |
 | Amazatic Solutions | [UI/UX Designer](<https://amazatic.com/jobs/ui-ux-designers/>) | Pune, Maharashtra, India | 2+ years of professional experience in UI/UX design. | Unconfirmed |  |
 | Objectways | [UI/UX Designer – Figma](<https://objectways.com/careers/ui-ux-designer-figma/>) | Chennai, India | 3–6 years of experience in UI/UX or Product Design | Verified open |  |
+| NilaApps | [UI/UX Designer](<https://www.nilaappsindia.com/UI-UX-Designer.html>) | Chennai, Tamil Nadu, India | 0 - 2 years | Verified open |  |
+| Innovators Tech Solutions | [UI / UX Designer](<https://innovatorstech.com/careers/ui-ux-designer/>) | Hyderabad, Telangana, India (Hybrid) | Not stated | Verified open |  |
