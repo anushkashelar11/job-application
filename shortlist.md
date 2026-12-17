@@ -178,3 +178,5 @@
 | Objectways | [UI/UX Designer – Figma](<https://objectways.com/careers/ui-ux-designer-figma/>) | Chennai, India | 3–6 years of experience in UI/UX or Product Design | Verified open |  |
 | NilaApps | [UI/UX Designer](<https://www.nilaappsindia.com/UI-UX-Designer.html>) | Chennai, Tamil Nadu, India | 0 - 2 years | Verified open |  |
 | Innovators Tech Solutions | [UI / UX Designer](<https://innovatorstech.com/careers/ui-ux-designer/>) | Hyderabad, Telangana, India (Hybrid) | Not stated | Verified open |  |
+| MindManthan Software Solutions | [UI/UX Designer](<https://mindmanthansoftwaresolutions.com/careers?position=UI%2FUX+Designer>) | Noida, India (Hybrid) | 1–2 years | Verified open |  |
+| Sithafal Technologies | [UI/UX Designer](<https://www.sithafal.com/careers/ui-ux-designer>) | Tirupati, Andhra Pradesh, India | 1–3 years of experience in UI/UX Design or a related role. | Verified open |  |
