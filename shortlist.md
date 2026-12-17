@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-17 22:23:36 IST. Focused sweep. Complete. 1/1 batches, 23 boards read, 2 leads, 2 verified, 0 unconfirmed, 2 new listings.
+> 2026-12-17 22:46:51 IST. Scheduled sweep. Complete. 9/9 batches, 56 boards read, 12 leads, 9 verified, 1 unconfirmed, 10 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -184,3 +184,13 @@
 | Sithafal Technologies | [UI/UX Designer](<https://www.sithafal.com/careers/ui-ux-designer>) | Tirupati, Andhra Pradesh, India | 1–3 years of experience in UI/UX Design or a related role. | Verified open |  |
 | BusinessOnBot | [Product Designer](<https://www.ycombinator.com/companies/businessonbot/jobs/KlVzzvm-product-designer>) | Bengaluru, Karnataka, India | 2+ years of experience in product design, particularly with scalable end-user and business web-based applications. | Verified open |  |
 | Explorex | [UI/UX Designer](<https://www.ycombinator.com/companies/explorex/jobs/E8NCOjq-ui-ux-designer>) | Bengaluru, Karnataka, India | 3+ years | Verified open |  |
+| Radiant Code &amp; Connect | [UI/UX Designer](<https://radiantcodeconnect.com/job-ui-ux-designer.html>) | Ahmedabad, India (Hybrid / WFH) | 0–2 years in UI/UX design. | Verified open |  |
+| SoftVue Technology | [UI/UX Designer](<https://softvuetechnology.in/careers>) | Remote (Pune, India-based employer) | Not stated | Verified open |  |
+| CodeLamda Technologies | [UI/UX Designer](<https://www.codelamda.com/career/ui-ux-designer>) | Surat, India (On-site) | 1+ years of professional experience designing digital products (web or mobile) | Unconfirmed |  |
+| LinkUp Web | [UI/UX Designer](<https://www.linkupweb.in/careers>) | Noida, Sector 63, India (Hybrid) | 1–3 Years | Verified open |  |
+| APPIT Software Solutions | [UI/UX Designer (Figma &amp; Design Systems)](<https://www.appitsoftware.com/careers/ui-ux-designer-figma-design-systems-hyderabad>) | Hyderabad, India (Remote) | 3-5 years of professional UI/UX design experience for web applications | Verified open |  |
+| OSAM | [UI/UX Designer](<https://osamdesign.com/vacancies/ui-ux-designer/>) | Remote (India eligible) | Not stated | Verified open |  |
+| ITA GROUPE | [UI/UX Designer](<https://www.itagroupe.com/careers/ui-ux-designer>) | Remote (India eligible) | 2–4 years or equivalent hands-on experience | Verified open |  |
+| KoldaTech | [UI/UX Designer](<https://koldatech.com/careers-vacansy/2>) | Remote (India eligible) | Proven experience as a UI/UX Designer working on web and/or mobile products | Verified open |  |
+| Anthropic | [Product Designer](<https://job-boards.greenhouse.io/anthropic/jobs/5152817008>) | San Francisco, CA / New York, NY / Seattle, WA, USA (Hybrid) | Experience designing and shipping complex workflows, enterprise/B2B SaaS, developer tools, or API products end-to-end | Verified open |  |
+| Tech9logy Creators | [Associate UI/UX Designer](<https://careers.tech9logy.com/job-details/OTE=/MQ==>) | Faridabad, Haryana, India | 6 months to 1 year in title; 1–2 years in description; up to 2 years in experience field | Verified open |  |
