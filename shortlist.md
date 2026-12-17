@@ -1,5 +1,7 @@
 # Design job shortlist
 
+> 2026-12-17 22:23:36 IST. Focused sweep. Complete. 1/1 batches, 23 boards read, 2 leads, 2 verified, 0 unconfirmed, 2 new listings.
+
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
 | Esko | [User Experience Designer I](<https://veralto.wd1.myworkdayjobs.com/eskojobs/job/Bangalore-Karnataka-India/User-Experience-Designer-I_R10269599>) | Bengaluru | 1–3 years | Verified open |  |
@@ -180,3 +182,5 @@
 | Innovators Tech Solutions | [UI / UX Designer](<https://innovatorstech.com/careers/ui-ux-designer/>) | Hyderabad, Telangana, India (Hybrid) | Not stated | Verified open |  |
 | MindManthan Software Solutions | [UI/UX Designer](<https://mindmanthansoftwaresolutions.com/careers?position=UI%2FUX+Designer>) | Noida, India (Hybrid) | 1–2 years | Verified open |  |
 | Sithafal Technologies | [UI/UX Designer](<https://www.sithafal.com/careers/ui-ux-designer>) | Tirupati, Andhra Pradesh, India | 1–3 years of experience in UI/UX Design or a related role. | Verified open |  |
+| BusinessOnBot | [Product Designer](<https://www.ycombinator.com/companies/businessonbot/jobs/KlVzzvm-product-designer>) | Bengaluru, Karnataka, India | 2+ years of experience in product design, particularly with scalable end-user and business web-based applications. | Verified open |  |
+| Explorex | [UI/UX Designer](<https://www.ycombinator.com/companies/explorex/jobs/E8NCOjq-ui-ux-designer>) | Bengaluru, Karnataka, India | 3+ years | Verified open |  |
