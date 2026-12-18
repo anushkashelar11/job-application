@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-18 10:13:07 IST. Scheduled sweep. Complete. 9/9 batches, 0 boards read, 20 leads, 18 verified, 1 unconfirmed, 19 new listings.
+> 2026-12-18 12:00:01 IST. Scheduled sweep. Complete. 9/9 batches, 58 boards read, 24 leads, 18 verified, 4 unconfirmed, 22 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -213,3 +213,25 @@
 | TheWebVale | [UX Designer](<https://www.thewebvale.com/careers/ux-designer>) | Remote / Hybrid, Bhopal, India | 2–4 years of focused UX design experience for digital products and platforms. | Verified open |  |
 | TheWebVale | [Interaction Designer](<https://www.thewebvale.com/careers/interaction-designer>) | Remote / Hybrid, Bhopal, India | 2–4 years of experience specializing in interaction design or digital motion design. | Verified open |  |
 | UltraModern Technologies | [UI/UX Designer](<https://www.ultramoderntechnologies.com/career/ui-ux-designer>) | Indore, Madhya Pradesh | 2–4 yrs | Verified open |  |
+| Maxim AI | [Product Designer](<https://webflow.getmaxim.ai/jobs/product-designer>) | Bangalore, India | 1-3 years of product or visual design experience in a fast-moving start-up and have owned outcomes end-to-end. | Verified open |  |
+| EduRankAI | [Associate Product Designer](<https://www.edurankai.in/careers/associate-product-designer>) | Kolkata, West Bengal, India | 0–2 years of experience in product design, UI/UX design, or interaction design | Verified open |  |
+| Maverick Software | [UI/UX Designer](<https://www.mavericksoftware.in/career.php>) | Pune, India | 0-1 | Unconfirmed |  |
+| SGC Technologies | [UI/UX Designer](<https://www.sgctechnologies.com/careers>) | Pune, India / Remote | 1+ Years | Verified open |  |
+| Xplore Logic System | [UI/UX Designer](<https://xplorelogic.com/career/>) | Pune, India | Not stated | Verified open |  |
+| Young Element India | [UI/UX Designer](<https://youngelementindia.com/career.html>) | Pune, India | 2-5 years | Unconfirmed |  |
+| Finxbridge | [UI/UX Designer](<https://finxbridge.com/careers>) | Bengaluru, India | 3-5 years | Verified open |  |
+| JustJi | [UI/UX Designer (Fresher)](<https://justji.com/careers/mumbai/ui-ux-designer-fresher>) | Mumbai, Maharashtra | 0–1 year | Verified open |  |
+| JustJi | [UI/UX Designer (Fresher)](<https://justji.com/careers/noida/ui-ux-designer-fresher>) | Noida, Uttar Pradesh | 0–1 year | Verified open |  |
+| JustJi | [UI/UX Designer (1–2 Years Experience)](<https://justji.com/careers/chennai/ui-ux-designer-1-2-years>) | Chennai, Tamil Nadu | 1–2 years | Verified open |  |
+| AROORAA | [UI/UX Product Designer](<https://arooraa.com/careers/ui-ux-product-designer>) | Chennai, Tamil Nadu | Not stated | Verified open |  |
+| NeonAITech | [UI/UX Designer](<https://neonaitech.com/careers/ui-ux-designer/>) | Greater Noida, Uttar Pradesh | 3+ years designing web or mobile products, with a strong portfolio. | Verified open |  |
+| ZypeLabs | [UI and UX Designer](<https://www.zypelabs.com/careers/ui-ux-designer-3-plus-years>) | Begumpet, Hyderabad, Telangana (Hybrid) | Minimum 3+ years of professional experience designing B2B SaaS platforms, complex enterprise dashboards, or consumer-grade web apps. | Unconfirmed |  |
+| NeonArc Labs | [UI/UX Designer](<https://www.neonarc.in/careers>) | Remote (India) | 2–4 years experience; 2+ years of product design experience | Verified open |  |
+| Namsbel | [UI/UX Designer](<https://www.namsbel.com/namsbel.com/index.php/careers>) | Remote (India) | 2-5 yrs | Verified open |  |
+| Raushang4 Technology | [UI/UX Designer](<https://www.raushang4.tech/careers>) | Remote (India) | Not stated | Verified open |  |
+| Universal Technologies | [Product Designer](<https://universal-technologies.com/careers/product-designer>) | Remote (India eligible) | 4+ years designing shipped software products, not just concepts. | Verified open |  |
+| JustJi | [UI/UX Designer (Fresher)](<https://justji.com/careers/jaipur/ui-ux-designer-fresher>) | Jaipur, Rajasthan | 0–1 year | Verified open |  |
+| Orange Health Labs | [Product Designer](<https://orangehealth.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6aeadd79b8594>) | Bengaluru, Karnataka | 1–4 years overall. 1–3 years of hands-on experience in Product Design, UX/UI Design. | Verified open |  |
+| JustJi | [UI/UX Designer (1–2 Years Experience)](<https://justji.com/careers/jaipur/ui-ux-designer-1-2-years>) | Jaipur, Rajasthan | 1–2 years | Verified open |  |
+| Srkwebapp Innovations LLP | [UI/UX Designer](<https://www.srkwebappinnovations.com/career>) | Mansarovar, Jaipur, Rajasthan | 1–3 Years relevant experience | Unconfirmed |  |
+| JustJi | [UI/UX Designer (2+ Years Experience)](<https://justji.com/careers/jaipur/ui-ux-designer-2-plus-years>) | Jaipur, Rajasthan | 2+ years | Verified open |  |
