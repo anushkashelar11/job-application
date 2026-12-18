@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-18 06:09:59 IST. Scheduled sweep. Failed. 0/9 batches, 58 boards read, 0 leads, 0 verified, 0 unconfirmed, 0 new listings.
+> 2026-12-18 10:13:07 IST. Scheduled sweep. Complete. 9/9 batches, 0 boards read, 20 leads, 18 verified, 1 unconfirmed, 19 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -194,3 +194,22 @@
 | KoldaTech | [UI/UX Designer](<https://koldatech.com/careers-vacansy/2>) | Remote (India eligible) | Proven experience as a UI/UX Designer working on web and/or mobile products | Verified open |  |
 | Anthropic | [Product Designer](<https://job-boards.greenhouse.io/anthropic/jobs/5152817008>) | San Francisco, CA / New York, NY / Seattle, WA, USA (Hybrid) | Experience designing and shipping complex workflows, enterprise/B2B SaaS, developer tools, or API products end-to-end | Verified open |  |
 | Tech9logy Creators | [Associate UI/UX Designer](<https://careers.tech9logy.com/job-details/OTE=/MQ==>) | Faridabad, Haryana, India | 6 months to 1 year in title; 1–2 years in description; up to 2 years in experience field | Verified open |  |
+| Hoopr | [Product Designer](<https://hoopr.ai/careers/product-designer-mumbai>) | Mumbai, India (On-site) | 1–3 years in listing header. 0–2 years in product or UI/UX design in detailed requirements. Internships, freelance and strong personal projects count. | Verified open |  |
+| Reckon | [Product Designer](<https://usereckon.ai/careers/product-designer>) | Bengaluru, India (Hybrid) | Not stated | Unconfirmed |  |
+| PMB Informatics | [UI/UX Designer](<https://www.pmbinformatics.com/careers>) | Hyderabad, India (On-site) | 1–3 years | Verified open |  |
+| RexonSoftTech | [UI/UX Designer &amp; Frontend Specialist](<https://rexonsofttech.in/careers>) | Chennai, India (Hybrid) | 1 - 3 Years | Verified open |  |
+| Tudip Technologies | [UI/UX Designer](<https://tudip.com/job/ui-ux-designer/>) | Mumbai, India | 2+ years of experience in UI/UX Design. | Verified open |  |
+| RCV Technologies | [UI/UX Designer](<https://www.rcvtechnologies.com/ui-ux-designer/>) | Sector 63, Noida, India | 2+ years of professional experience in UI/UX or Product Design. | Verified open |  |
+| AI Scholars | [UI/UX Designer](<https://www.aischolars.in/jobs/ui-ux-designer>) | Noida, India (On-site) | Minimum 2 years of professional experience in UI/UX design. | Verified open |  |
+| Hello Code | [UI/UX Designer](<https://www.hellocodes.in/careers.html>) | Kochi, Kerala, India | 2-4 years experience; 2+ years of UI/UX design experience | Verified open |  |
+| TechWebs | [UI/UX Designer](<https://www.techwebs.in/careers>) | Remote, India | 1-2 Years | Verified open |  |
+| Menu360 | [UI/UX Product Designer](<https://www.menu360.in/careers>) | Remote, India | 2 - 4 Years | Verified open |  |
+| FeedPi | [Product Designer](<https://www.feedpi.in/company/careers>) | Chennai / Remote, India | 3+ years product design experience (B2B SaaS) | Verified open |  |
+| Foxion Technologies | [Product Designer (UX/UI)](<https://www.foxion.in/careers>) | Remote, India | 3–5 years | Verified open |  |
+| Daydreamsoft Infotech LLP | [UX/UI Designer](<https://www.daydreamsoft.com/career/ux-ui-designer-jobs-in-surat>) | Surat, Gujarat | 0-2 Years | Verified open |  |
+| Hunani Infotech | [UI/UX Designer](<https://hunaniinfotech.com/careers/>) | Surat, Gujarat (On-site) | 1–3 years | Verified open |  |
+| Dollop InfoTech | [UI/UX Designer (Mid-Level)](<https://www.dollopinfotech.com/careers/>) | Indore, Madhya Pradesh | 1–3 Yrs Exp | Verified open |  |
+| Infocuz | [UI/UX Designer](<https://www.infocuz.in/careers/>) | Indore, Madhya Pradesh | 1-3 Years | Verified open |  |
+| TheWebVale | [UX Designer](<https://www.thewebvale.com/careers/ux-designer>) | Remote / Hybrid, Bhopal, India | 2–4 years of focused UX design experience for digital products and platforms. | Verified open |  |
+| TheWebVale | [Interaction Designer](<https://www.thewebvale.com/careers/interaction-designer>) | Remote / Hybrid, Bhopal, India | 2–4 years of experience specializing in interaction design or digital motion design. | Verified open |  |
+| UltraModern Technologies | [UI/UX Designer](<https://www.ultramoderntechnologies.com/career/ui-ux-designer>) | Indore, Madhya Pradesh | 2–4 yrs | Verified open |  |
