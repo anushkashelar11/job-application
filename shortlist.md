@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-21 14:01:43 IST. Scheduled sweep. Complete. 9/9 batches, 56 boards read, 13 leads, 3 verified, 5 unconfirmed, 8 new listings.
+> 2026-12-21 16:00:05 IST. Scheduled sweep. Complete. 9/9 batches, 57 boards read, 17 leads, 9 verified, 3 unconfirmed, 12 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -270,3 +270,15 @@
 | OmniTech Solutions | [UI/UX Designer](<https://www.omnitechsolution.com/solutions/jobs/ui-ux-designer>) | Remote (India eligible) | Minimum 3+ years of UI/UX design experience with strong portfolio showcasing design skills | Verified open |  |
 | HENNGE | [UI/UX Designer](<https://recruit.hennge.com/en/mid-career-ngh/ui-ux-designer/>) | Tokyo, Japan | 3+ years of experience in UI/UX design, with a focus on product design | Unconfirmed |  |
 | Startupbricks | [Product Designer (UI/UX &amp; Design Systems)](<https://www.startupbricks.in/careers/senior-product-designer>) | Bengaluru / Remote (India) | 2-5 years of professional UI/UX and product design experience for digital SaaS or web products. | Unconfirmed |  |
+| Baagul LLP | [UI/UX Designer](<https://baagul.in/career/ui-ux-designer>) | HSR Layout, Bengaluru, India (On-site) | Freshers with strong real-world project portfolios and experienced designers may apply. | Verified open |  |
+| Skild AI | [UI/UX Designer](<https://job-boards.greenhouse.io/skildai-careers/jobs/4483820008>) | Bengaluru, India | Not stated | Verified open |  |
+| Infomanav | [UI/UX Designer](<https://www.infomanav.com/uiux-designer>) | Nashik, Maharashtra, India | 1-2 years of experience in UI/UX design, preferably in a tech environment. | Verified open |  |
+| Rainbow Shine Infotech | [UX Designer](<https://www.rainbowshineinfotech.com/careers/ux-designer>) | Rewa, Madhya Pradesh, India (On-site) | 1-3 Years (Creative Designer). | Verified open |  |
+| AppsForBharat | [Product Designer (AI-First Consumer Tech)](<https://careers.kula.ai/appsforbharat/66097-product-designer>) | HSR Layout, Bengaluru, India (On-site) | 3–6 years of experience designing consumer-facing products, demonstrating strong interaction design and problem-solving skills | Verified open |  |
+| Webyansh | [UI/UX Designer](<https://webyansh.com/careers/ui-ux-designer>) | Bengaluru, India (On-site) | 3+ years of experience in UI/UX design for web and mobile interfaces | Unconfirmed |  |
+| MumStars Tech India Private Limited | [UI/UX Designer](<https://mumstarstech.com/jobs/ui-ux-designer/>) | Bengaluru, India (On-site) | 3-4+ years of experience as a UI/UX Designer, with a portfolio showcasing relevant projects | Unconfirmed |  |
+| MARK2 Technologies | [Product &amp; UI/UX Designer](<https://www.mark2.in/careers/product-ui-ux-designer>) | Remote, India | 2+ years designing B2B SaaS, web apps, or mobile products. | Verified open |  |
+| Triplespeed | [Product Designer I](<https://binary.so/Erq2LYH>) | Indiranagar, Bengaluru, India | 1–5 years of UX/UI design experience | Unconfirmed |  |
+| Redpulse Software | [UI/UX Designer](<https://redpulsesoftware.in/career>) | Karur, Tamil Nadu (On-site) | Fresher – 2 years | Verified open |  |
+| Codetailor Softech | [UI/UX Designer](<https://codetailor.in/jobs/ui-ux-designer>) | Surat, Gujarat (On-site) | 1-2 years | Verified open |  |
+| Delhi Angel Network | [UI/UX Designer](<https://delhiangelnetwork.in/career.html>) | New Delhi (Hybrid) | Not stated | Verified open |  |
