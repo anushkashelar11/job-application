@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-21 10:04:43 IST. Scheduled sweep. Complete. 9/9 batches, 0 boards read, 13 leads, 10 verified, 3 unconfirmed, 13 new listings.
+> 2026-12-21 12:00:06 IST. Scheduled sweep. Complete. 9/9 batches, 58 boards read, 14 leads, 11 verified, 3 unconfirmed, 14 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -248,3 +248,17 @@
 | Saakar Media Studio | [UI / UX Designer](<https://saakarmedia.com/careers/ui-ux-designer>) | Pune, India / Remote | 3+ years shipping product. Comfortable in Figma and FigJam. | Verified open |  |
 | Appsrow | [Jr. UI/UX Designer](<https://career.appsrow.com/ui-ux-designer>) | Ahmedabad, Gujarat, India | Experience designing brand identity assets such as logos, guidelines, and brand kits | Unconfirmed |  |
 | Fifth M | [UI/UX Designer](<https://fifthm.com/careers>) | Ahmedabad, Gujarat, India | Not stated | Verified open |  |
+| DigiGlobal | [UI/UX Designer](<https://server-digiglobal.in/digiglobal.in/career>) | Bengaluru, Karnataka | 1–4 years | Unconfirmed |  |
+| Lumebyte Technology | [UI/UX Designer](<https://www.lumebyte.com/joinus>) | Indore, Madhya Pradesh (On-site) | 1 - 2 Years | Verified open |  |
+| TRONEXA | [UI/UX Designer](<https://www.tronexa.com/careers>) | Indore, India / Remote | Not stated | Verified open |  |
+| MindTickle | [UX Designer](<https://jobs.smartrecruiters.com/MindTickle/743999651032183>) | Pune, India (inferred from Balewadi office reference) | 3+ year experience in designing web and mobile applications. | Verified open |  |
+| Lopez Design | [UI-UX Designer](<https://thisislopez.com/ui-ux-designer-mid-level>) | Gurgaon, Haryana, India (On-site) | Up to 2 years of professional experience as a UX/UI Designer, preferably within a design agency or a fast-paced in-house team. | Unconfirmed |  |
+| Freshora Digital Technologies | [UI/UX Designer](<https://www.freshora.ai/careers/ui-ux-designer-jobs-in-chennai>) | Chennai, Tamil Nadu, India | Candidates with relevant UI/UX skills, portfolio, or project experience | Verified open |  |
+| Brandstory Digital | [Product Designer](<https://www.brandstorydigital.in/product-designer-jobs-in-mumbai/>) | Malad East, Mumbai, Maharashtra, India | 1–4 Years | Verified open |  |
+| Sahajway Technologies | [UI/UX Designer](<https://sahajwaytechnologies.com/careers>) | Remote (India eligible) | Freshers accepted with a project or portfolio | Verified open |  |
+| Arham Web Works | [UI/UX Designer](<https://arhamwebworks.com/career/ui-ux-designer/>) | Surat, Gujarat | 0–1 years of experience in UI/UX design (Freshers with strong portfolio can apply) | Unconfirmed |  |
+| JustJi | [UI/UX Designer (Fresher)](<https://justji.com/careers/coimbatore/ui-ux-designer-fresher>) | Coimbatore, Tamil Nadu | 0–1 year | Verified open |  |
+| Asket Studio | [UI/UX Designer](<https://asketstudio.in/career/ui-ux-designer>) | Rajkot, Gujarat (On-site) | Not stated | Verified open |  |
+| Nexeon Systems | [UI/UX Designer](<https://nexeonsystems.com/careers/ui-ux-designer>) | Surat, Gujarat (On-site) | 1–3 Years | Verified open |  |
+| Ecourge Innovations | [UI/UX Designer](<https://ecourge.com/careers>) | Surat, Gujarat | 2+ years designing digital products | Verified open |  |
+| Edverise | [UI/UX Designer](<https://edverise.com/careers/jobs/ui-ux-designer>) | Bhubaneswar, Odisha (On-site) | 2-4 years of UI/UX design experience on web products, ideally SaaS or B2B platforms. | Verified open |  |
