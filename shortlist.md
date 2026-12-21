@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-21 04:10:42 IST. Scheduled sweep. Failed. 0/9 batches, 58 boards read, 0 leads, 0 verified, 0 unconfirmed, 0 new listings.
+> 2026-12-21 10:04:43 IST. Scheduled sweep. Complete. 9/9 batches, 0 boards read, 13 leads, 10 verified, 3 unconfirmed, 13 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -235,3 +235,16 @@
 | JustJi | [UI/UX Designer (1–2 Years Experience)](<https://justji.com/careers/jaipur/ui-ux-designer-1-2-years>) | Jaipur, Rajasthan | 1–2 years | Verified open |  |
 | Srkwebapp Innovations LLP | [UI/UX Designer](<https://www.srkwebappinnovations.com/career>) | Mansarovar, Jaipur, Rajasthan | 1–3 Years relevant experience | Unconfirmed |  |
 | JustJi | [UI/UX Designer (2+ Years Experience)](<https://justji.com/careers/jaipur/ui-ux-designer-2-plus-years>) | Jaipur, Rajasthan | 2+ years | Verified open |  |
+| Auxzon Solutions | [Associate - UI/UX Designer](<https://auxzons.com/careers/ui-ux-designer>) | Remote (India) | 0-2 years | Verified open |  |
+| Jark World | [Product Designer](<https://jark.world/career/product-designer>) | Remote (India) | Not stated | Verified open |  |
+| Taskly Anything | [UI/UX Designer](<https://tasklyanything.ai/careers/ui-ux-designer>) | Remote (India eligible) | 2–6 years designing shipped digital products, shown in a portfolio that explains your reasoning, not only final screens. | Verified open |  |
+| Zluck Solutions | [UIUX Designer](<https://zluck.com/career/>) | Surat, Gujarat, India | 1 to 2 Years | Unconfirmed |  |
+| Unfold Infotech | [UI/UX Designer](<https://unfoldinfotech.com/career.html>) | Surat, Gujarat, India (Hybrid or remote considered) | Not stated | Verified open |  |
+| Techify Labs | [UI/UX Designer](<https://www.techifylabs.in/careers>) | Pune, Maharashtra, India (Hybrid) | 2–4 years | Verified open |  |
+| XFactr.AI | [UI/UX Designer](<https://xfactr.ai/jobs/ui-ux-designer/>) | Bengaluru, India | 0–2 years of experience in UI/UX design or a related field. | Verified open |  |
+| Vyoma Linguistic Labs Foundation | [UI/UX Designer](<https://www.vyoma.org/careers/>) | Nagarbhavi, Bengaluru, India | 2–5 years of experience in UI/UX or Website Design. | Verified open |  |
+| Medismo | [UI/UX Product Designer](<https://medismo.in/careers>) | Bengaluru, India (remote considered) | 1-3 years designing digital products or websites, with a portfolio you can show | Unconfirmed |  |
+| Sirsonite Solutions Pvt. Ltd. | [UI/UX Designer](<https://www.sirsonite.in/career-details/UI-UX-Designer>) | Hinjewadi, Pune, India | 2+ years of experience in UI/UX Design. | Verified open |  |
+| Saakar Media Studio | [UI / UX Designer](<https://saakarmedia.com/careers/ui-ux-designer>) | Pune, India / Remote | 3+ years shipping product. Comfortable in Figma and FigJam. | Verified open |  |
+| Appsrow | [Jr. UI/UX Designer](<https://career.appsrow.com/ui-ux-designer>) | Ahmedabad, Gujarat, India | Experience designing brand identity assets such as logos, guidelines, and brand kits | Unconfirmed |  |
+| Fifth M | [UI/UX Designer](<https://fifthm.com/careers>) | Ahmedabad, Gujarat, India | Not stated | Verified open |  |
