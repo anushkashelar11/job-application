@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-21 12:00:06 IST. Scheduled sweep. Complete. 9/9 batches, 58 boards read, 14 leads, 11 verified, 3 unconfirmed, 14 new listings.
+> 2026-12-21 14:01:43 IST. Scheduled sweep. Complete. 9/9 batches, 56 boards read, 13 leads, 3 verified, 5 unconfirmed, 8 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -262,3 +262,11 @@
 | Nexeon Systems | [UI/UX Designer](<https://nexeonsystems.com/careers/ui-ux-designer>) | Surat, Gujarat (On-site) | 1–3 Years | Verified open |  |
 | Ecourge Innovations | [UI/UX Designer](<https://ecourge.com/careers>) | Surat, Gujarat | 2+ years designing digital products | Verified open |  |
 | Edverise | [UI/UX Designer](<https://edverise.com/careers/jobs/ui-ux-designer>) | Bhubaneswar, Odisha (On-site) | 2-4 years of UI/UX design experience on web products, ideally SaaS or B2B platforms. | Verified open |  |
+| Worklage | [UI/UX Designer](<https://www.worklage.com/careers/ui-ux-designer>) | Bengaluru, India (Hybrid) | 2-5 years of UI/UX design experience for web and mobile | Unconfirmed |  |
+| LightMetrics | [Product Designer 2](<https://www.lightmetrics.ai/career/product-designer-2>) | Bengaluru, India (Hybrid) | 4–6 years product design experience, with 2+ years on enterprise/B2B products (web + mobile) | Verified open |  |
+| Indatasys | [UI/UX Designer](<https://indatasys.in/career>) | Bhubaneswar, Odisha, India | 0–2 Years | Unconfirmed |  |
+| Papigen | [UX Designer](<https://jobs.pyjamahr.com/papigen/ux-designer>) | Remote (India eligible) | 1 - 4 years | Unconfirmed |  |
+| Cylus Creators | [UI/UX Designer](<https://cyluscreators.com/careers/>) | Remote (India eligible) | Not stated | Verified open |  |
+| OmniTech Solutions | [UI/UX Designer](<https://www.omnitechsolution.com/solutions/jobs/ui-ux-designer>) | Remote (India eligible) | Minimum 3+ years of UI/UX design experience with strong portfolio showcasing design skills | Verified open |  |
+| HENNGE | [UI/UX Designer](<https://recruit.hennge.com/en/mid-career-ngh/ui-ux-designer/>) | Tokyo, Japan | 3+ years of experience in UI/UX design, with a focus on product design | Unconfirmed |  |
+| Startupbricks | [Product Designer (UI/UX &amp; Design Systems)](<https://www.startupbricks.in/careers/senior-product-designer>) | Bengaluru / Remote (India) | 2-5 years of professional UI/UX and product design experience for digital SaaS or web products. | Unconfirmed |  |
