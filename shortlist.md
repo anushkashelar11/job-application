@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-22 14:11:37 IST. Scheduled sweep. Failed. 0/9 batches, 13 boards read, 0 leads, 0 verified, 0 unconfirmed, 0 new listings.
+> 2026-12-22 16:00:01 IST. Scheduled sweep. Complete. 9/9 batches, 57 boards read, 16 leads, 9 verified, 0 unconfirmed, 9 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -291,3 +291,12 @@
 | CLOUD6 | [UI/UX Designer](<https://www.cloud6.ae/career/uiux-designer-hybrid>) | Kochi, Kerala, India (Hybrid) | At least 1 year of experience in a similar digital/creative agency environment. | Verified open |  |
 | Next Generation Technologies | [UI/UX Designer](<https://nextgenerationtechnologies.in/careers/ui-ux-designer>) | Rajkot, Gujarat, India (On-site) | 2+ years of UI/UX experience | Verified open |  |
 | HOSHŌ DIGITAL | [Jr. UI UX Designer](<https://hoshodigital.com/jobs/jr-ui-ux-designer/>) | Indore, Madhya Pradesh, India | 3–5 years of professional experience in UI/UX design. | Unconfirmed |  |
+| JustJi | [UI/UX Designer (Fresher)](<https://justji.com/careers/bengaluru/ui-ux-designer-fresher>) | Bengaluru, India | 0–1 year | Verified open |  |
+| JustJi | [UI/UX Designer (1–2 Years Experience)](<https://justji.com/careers/bengaluru/ui-ux-designer-1-2-years>) | Bengaluru, India | 1–2 years | Verified open |  |
+| JustJi | [UI/UX Designer (2+ Years Experience)](<https://justji.com/careers/bengaluru/ui-ux-designer-2-plus-years>) | Bengaluru, India | 2+ years | Verified open |  |
+| JustJi | [UI/UX Designer (1–2 Years Experience)](<https://justji.com/careers/noida/ui-ux-designer-1-2-years>) | Noida, India | 1–2 years | Verified open |  |
+| VProve Solutions | [Product Designer](<https://www.vprovesolutions.com/careers/product-designer>) | Bengaluru, India (Hybrid) | 3–5 years of product design experience | Verified open |  |
+| Propstack | [UI / UX Designer](<https://propstack.hire.trakstar.com/jobs/fk066c8/>) | Mumbai, Maharashtra, India | Two to six years of user experience design experience for software, Web applications which leverage emergent technologies, consumer electronics and/or mobile devices | Verified open |  |
+| DexaMinds | [UI/UX Designer](<https://dexaminds.com/careers/ui-ux-designer/>) | Hyderabad, Telangana, India (Hybrid) | 3+ years of experience in UI/UX design for digital products | Verified open |  |
+| CityPulse | [UI/UX Designer](<https://citypulses.in/career.html>) | Remote (India) | 2–4 years | Verified open |  |
+| Bachatt | [Figma UI/UX Designer](<https://bachatt.in/careers/10>) | Delhi NCR, India | 2+ years of hands-on experience designing mobile and web applications | Verified open |  |
