@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-22 08:06:06 IST. Scheduled sweep. Failed. 0/9 batches, 57 boards read, 0 leads, 0 verified, 0 unconfirmed, 0 new listings.
+> 2026-12-22 12:00:05 IST. Scheduled sweep. Complete. 9/9 batches, 58 boards read, 13 leads, 6 verified, 3 unconfirmed, 9 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -282,3 +282,12 @@
 | Redpulse Software | [UI/UX Designer](<https://redpulsesoftware.in/career>) | Karur, Tamil Nadu (On-site) | Fresher – 2 years | Verified open |  |
 | Codetailor Softech | [UI/UX Designer](<https://codetailor.in/jobs/ui-ux-designer>) | Surat, Gujarat (On-site) | 1-2 years | Verified open |  |
 | Delhi Angel Network | [UI/UX Designer](<https://delhiangelnetwork.in/career.html>) | New Delhi (Hybrid) | Not stated | Verified open |  |
+| InvoIdea Technologies | [UI/UX Designer](<https://invoidea.com/career/uiux-designer>) | Noida, Uttar Pradesh, India | Not stated | Unconfirmed |  |
+| RGB Design Studio | [UI/UX Designer](<https://rgbdesignstudio.in/career.php>) | Pune, Maharashtra, India | Fresher or experienced candidates are welcome | Verified open |  |
+| DesignCoz | [Product Designer](<https://www.designcoz.com/careers/product-designer>) | Mumbai, Maharashtra, India (Hybrid) | 0–1.5 years of experience (internships count) | Unconfirmed |  |
+| IT Guru Solutions | [UI/UX Designer](<https://www.itgurusolutions.in/careers/ui-ux-designer/>) | Noida, India | 3+ years of experience in UI/UX design | Verified open |  |
+| WebGrowPrime | [UI/UX Designer](<https://www.webgrowprime.in/career>) | Remote, India | 1-3 Years | Verified open |  |
+| 7StartUp | [Freelance UI/UX Designer (Figma)](<https://www.7startup.in/job.php?slug=freelance-ui-ux-designer-figma-remote>) | Remote, India | 2 – 5 years | Verified open |  |
+| CLOUD6 | [UI/UX Designer](<https://www.cloud6.ae/career/uiux-designer-hybrid>) | Kochi, Kerala, India (Hybrid) | At least 1 year of experience in a similar digital/creative agency environment. | Verified open |  |
+| Next Generation Technologies | [UI/UX Designer](<https://nextgenerationtechnologies.in/careers/ui-ux-designer>) | Rajkot, Gujarat, India (On-site) | 2+ years of UI/UX experience | Verified open |  |
+| HOSHŌ DIGITAL | [Jr. UI UX Designer](<https://hoshodigital.com/jobs/jr-ui-ux-designer/>) | Indore, Madhya Pradesh, India | 3–5 years of professional experience in UI/UX design. | Unconfirmed |  |
