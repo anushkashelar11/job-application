@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-23 06:14:54 IST. Scheduled sweep. Failed. 0/9 batches, 54 boards read, 0 leads, 0 verified, 0 unconfirmed, 0 new listings.
+> 2026-12-23 10:08:24 IST. Scheduled sweep. Partial. 6/9 batches, 51 boards read, 11 leads, 4 verified, 1 unconfirmed, 5 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -300,3 +300,8 @@
 | DexaMinds | [UI/UX Designer](<https://dexaminds.com/careers/ui-ux-designer/>) | Hyderabad, Telangana, India (Hybrid) | 3+ years of experience in UI/UX design for digital products | Verified open |  |
 | CityPulse | [UI/UX Designer](<https://citypulses.in/career.html>) | Remote (India) | 2–4 years | Verified open |  |
 | Bachatt | [Figma UI/UX Designer](<https://bachatt.in/careers/10>) | Delhi NCR, India | 2+ years of hands-on experience designing mobile and web applications | Verified open |  |
+| Airavat Web Consultancy | [UI/UX Designer](<https://airavatweb.com/career>) | Remote, India | 0–3 years | Verified open |  |
+| Atherix Infotech | [UI/UX Designer](<https://www.atherix.in/careers?role=ui-ux-designer>) | Surat, Gujarat | Not stated | Verified open |  |
+| Infothinks | [UI / UX Designer](<https://www.infothinks.com/careers>) | Jaipur, Rajasthan | 2–4 years | Verified open |  |
+| Mark AI | [UI/UX Designer](<https://markai.in/careers/ui-ux>) | Bengaluru, India (On-site) | 1-3 yrs | Verified open |  |
+| Mellow Designs | [UI/UX Designer](<https://www.mellowdesigns.co/jobs/ui-ux-designer-3-yrs-design-background>) | Bengaluru, India | 3+ years in the UI/UX industry. | Unconfirmed |  |
