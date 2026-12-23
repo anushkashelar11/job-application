@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-23 10:08:24 IST. Scheduled sweep. Partial. 6/9 batches, 51 boards read, 11 leads, 4 verified, 1 unconfirmed, 5 new listings.
+> 2026-12-23 12:00:06 IST. Scheduled sweep. Complete. 9/9 batches, 57 boards read, 21 leads, 10 verified, 2 unconfirmed, 12 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -305,3 +305,15 @@
 | Infothinks | [UI / UX Designer](<https://www.infothinks.com/careers>) | Jaipur, Rajasthan | 2–4 years | Verified open |  |
 | Mark AI | [UI/UX Designer](<https://markai.in/careers/ui-ux>) | Bengaluru, India (On-site) | 1-3 yrs | Verified open |  |
 | Mellow Designs | [UI/UX Designer](<https://www.mellowdesigns.co/jobs/ui-ux-designer-3-yrs-design-background>) | Bengaluru, India | 3+ years in the UI/UX industry. | Unconfirmed |  |
+| Nexovo | [UI/UX Designer](<https://technexovo.com/careers/ui-ux-designer>) | Pune / Mumbai, Maharashtra, India | 1–4 years; 1+ year of UI/UX design with a portfolio | Verified open |  |
+| Ethereal Labs | [Product Designer I](<https://binary.so/93f1SCG>) | HSR Layout, Bengaluru, India | 1–2 years of experience in product design or UI/UX design. | Unconfirmed |  |
+| Marlensoft | [UI/UX Designer](<https://www.marlensoft.com/careers/ux-uidesigner.html>) | Chennai, India | 1 to 2 Years. | Unconfirmed |  |
+| Exavibes | [UI/UX Designer](<https://www.exavibes.com/careers/46/ui-ux-designer>) | Borivali West, Mumbai, India | Not stated | Verified open |  |
+| NE Group | [UI UX Designer](<https://www.negroup.com/careers/jobs/jd-ui-ux-designer>) | Hyderabad, India | Prior experience as a UI/UX Designer as well as a strong portfolio of related projects | Verified open |  |
+| Design First | [UI/UX Designer](<https://www.designfirst.co.in/careerdetail/56>) | Kanjurmarg, Mumbai, India | 3-5 Years’ of experience as a UI/UX Designer for luxury brands or Luxury Designs or ecommerce and web platforms. | Verified open |  |
+| MyFinCards | [Junior Product Designer](<https://myfincards.com/careers/junior-product-designer>) | Remote (India eligible) | 0-2 years of professional experience or strong portfolio from internships/projects | Verified open |  |
+| HireLyf | [UI/UX Designer](<https://www.hirelyf.com/careers>) | Remote (India) | Not stated | Verified open |  |
+| TurnOnDigital | [UI/UX Designer](<https://www.turnondigital.com/careers/ui-ux-designer>) | Remote (India) | 3+ years of UI/UX design experience for digital products | Verified open |  |
+| VitaTech Healthcare Technologies | [UI/UX Designer - Healthcare Products](<https://www.vitatech.in/careers.php>) | Noida / Remote (India) | 3-5 Years | Verified open |  |
+| Cyntexa | [UI/UX Designer](<https://cyntexa.com/careers/ui-ux-designer/>) | Jaipur, India | 0-3 Years | Verified open |  |
+| Kareva Techsol | [UI/UX Designer](<https://www.kareva.in/careers/ui-ux-designer/>) | Kochi, Kerala, India (On-site) | 2–4 years designing websites or apps, with a strong portfolio | Verified open |  |
