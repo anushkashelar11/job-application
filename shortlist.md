@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-24 00:00:01 IST. Scheduled sweep. Partial. 7/9 batches, 57 boards read, 14 leads, 2 verified, 1 unconfirmed, 3 new listings.
+> 2026-12-24 02:00:01 IST. Scheduled sweep. Partial. 7/9 batches, 55 boards read, 10 leads, 4 verified, 0 unconfirmed, 4 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -337,3 +337,7 @@
 | ChainCraft Global | [Product Designer (AI UX)](<https://www.chaincraftglobal.com/careers>) | Remote (India) | Four or more years designing software products, with a portfolio that shows craft | Verified open |  |
 | InventionHill | [Product Designer](<https://www.inventionhill.com/careers/product-designer>) | Ahmedabad, India (On-site) | 4+ years of product design experience across web or mobile products. | Unconfirmed |  |
 | VAUG | [Product Designer](<https://www.vaug.in/careers/product-designer>) | India (Hybrid) | 4+ years in product design | Verified open |  |
+| Reyasun Technologies | [UI/UX Designer](<https://reyasuntechnologies.in/career>) | Madurai, India / Remote | Not stated | Verified open |  |
+| Softlance | [UI/UX Designer](<https://www.softlance.in/find-talent/>) | Chandigarh, India / Remote | Mid-level | Verified open |  |
+| DietOwl | [Product Designer](<https://dietowl.in/careers/>) | Remote (India eligible) | 3+ years designing consumer-facing products, ideally in health, fintech, or education | Verified open |  |
+| Cobox Technologies | [UI/UX Product Designer](<https://coboxtechnologies.com/careers/ui-ux-product-designer/>) | Ahmedabad, Gujarat (On-site) | 1–3 years. Must have 1+ year of UI/UX or product design experience. | Verified open |  |
