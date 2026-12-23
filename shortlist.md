@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-23 14:00:05 IST. Scheduled sweep. Complete. 9/9 batches, 57 boards read, 18 leads, 4 verified, 0 unconfirmed, 4 new listings.
+> 2026-12-23 16:00:05 IST. Scheduled sweep. Complete. 9/9 batches, 49 boards read, 16 leads, 6 verified, 2 unconfirmed, 8 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -321,3 +321,11 @@
 | DesignHQ | [Innovative UI/UX Designer](<https://www.designhq.io/careers>) | Remote, India | 2+ Years | Verified open |  |
 | Sukon | [UI/UX Designer](<https://www.sukon.in/career-ui-ux-designer>) | Remote (India eligible) | Mid to senior level: 3 to 6 years in product design with a portfolio. | Verified open |  |
 | JobSpri | [UI/UX Designer (Product Design)](<https://jobspri.com/careers/uiux-designer-product-design-07-dec-2026>) | Kurla, Mumbai, India (Hybrid) | 3–6 years. 3+ years of product design for web and mobile. | Verified open |  |
+| JustJi | [UI/UX Designer (1–2 Years Experience)](<https://www.justji.com/careers/pune/ui-ux-designer-1-2-years>) | Pune, India | 1–2 years | Verified open |  |
+| Cloudphysician | [Product Designer](<https://www.cloudphysician.net/assets/jds/Product_Designer_JD.pdf>) | Bengaluru, India (employer address, role location unconfirmed) | 3+ years of experience in product design - to be reflected in your portfolio (required). | Unconfirmed |  |
+| Thinkwik | [UI &amp; UX Designer](<https://www.thinkwik.com/careers/ui-ux-designer/>) | Ahmedabad, India | 3–5 years of hands-on experience as a UI/UX Designer. | Verified open |  |
+| Times Internet | [UX Designer](<https://timesinternet.hire.trakstar.com/jobs/fk04du/>) | Delhi NCR or Mumbai, India | 3-8 years of experience in designing UI for desktop, Web and Mobile platforms | Verified open |  |
+| PayPay | [Product Designer (UX/UI)](<https://job-boards.greenhouse.io/paypay/jobs/4182995004>) | Japan (Hybrid) | More than 3 years of hands-on professional experience in mobile app (iOS/Android) UX/UI design | Verified open |  |
+| 42Works | [UI/UX Designer](<https://42works.net/careers/>) | Mohali, Punjab, India | 1–2 years of practical experience in UI/UX design for web and mobile applications. | Verified open |  |
+| Rainbow Shine Infotech | [UI/UX Designer](<https://www.rainbowshineinfotech.com/careers/ui-ux-designer>) | Rewa, Madhya Pradesh, India | 1-3 Years | Verified open |  |
+| Savreeka | [Product Designer](<https://www.savreeka.com/careers.html>) | New Delhi, India (Hybrid) | 3–6 years | Unconfirmed |  |
