@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-23 12:00:06 IST. Scheduled sweep. Complete. 9/9 batches, 57 boards read, 21 leads, 10 verified, 2 unconfirmed, 12 new listings.
+> 2026-12-23 14:00:05 IST. Scheduled sweep. Complete. 9/9 batches, 57 boards read, 18 leads, 4 verified, 0 unconfirmed, 4 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -317,3 +317,7 @@
 | VitaTech Healthcare Technologies | [UI/UX Designer - Healthcare Products](<https://www.vitatech.in/careers.php>) | Noida / Remote (India) | 3-5 Years | Verified open |  |
 | Cyntexa | [UI/UX Designer](<https://cyntexa.com/careers/ui-ux-designer/>) | Jaipur, India | 0-3 Years | Verified open |  |
 | Kareva Techsol | [UI/UX Designer](<https://www.kareva.in/careers/ui-ux-designer/>) | Kochi, Kerala, India (On-site) | 2–4 years designing websites or apps, with a strong portfolio | Verified open |  |
+| Cloud Counselage Pvt Ltd | [Jr UI/UX Designer](<https://careers-page.com/cloud-counselage-pvt-ltd/job/L7377WX5>) | Remote, India (Kerala or Tamil Nadu only) | 2+ years of experience | Verified open |  |
+| DesignHQ | [Innovative UI/UX Designer](<https://www.designhq.io/careers>) | Remote, India | 2+ Years | Verified open |  |
+| Sukon | [UI/UX Designer](<https://www.sukon.in/career-ui-ux-designer>) | Remote (India eligible) | Mid to senior level: 3 to 6 years in product design with a portfolio. | Verified open |  |
+| JobSpri | [UI/UX Designer (Product Design)](<https://jobspri.com/careers/uiux-designer-product-design-07-dec-2026>) | Kurla, Mumbai, India (Hybrid) | 3–6 years. 3+ years of product design for web and mobile. | Verified open |  |
