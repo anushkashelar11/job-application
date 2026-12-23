@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-23 16:00:05 IST. Scheduled sweep. Complete. 9/9 batches, 49 boards read, 16 leads, 6 verified, 2 unconfirmed, 8 new listings.
+> 2026-12-23 18:00:05 IST. Scheduled sweep. Complete. 9/9 batches, 55 boards read, 15 leads, 4 verified, 1 unconfirmed, 5 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -329,3 +329,8 @@
 | 42Works | [UI/UX Designer](<https://42works.net/careers/>) | Mohali, Punjab, India | 1–2 years of practical experience in UI/UX design for web and mobile applications. | Verified open |  |
 | Rainbow Shine Infotech | [UI/UX Designer](<https://www.rainbowshineinfotech.com/careers/ui-ux-designer>) | Rewa, Madhya Pradesh, India | 1-3 Years | Verified open |  |
 | Savreeka | [Product Designer](<https://www.savreeka.com/careers.html>) | New Delhi, India (Hybrid) | 3–6 years | Unconfirmed |  |
+| Ektova Technologies | [UI / UX Designer](<https://www.ektova.com/careers/ui-ux-designer>) | Kochi, Kerala | 1 year. Qualifications specify 0–3 years as a UI-UX Designer or similar role and 0–3 years with HTML5 &amp; CSS3. | Verified open |  |
+| Designoweb Technologies | [UI/UX Designer](<https://designoweb.com/career/ui-ux-designer/>) | Noida, Uttar Pradesh, India | 1–2 years of experience in UI/UX or Product Design. | Verified open |  |
+| Brainstorm Force | [UI/UX Designer (Web Design)](<https://brainstormforce.com/join/uiux-web-designer/>) | Remote (India eligible) | Not stated | Verified open |  |
+| Zinwave Innovations | [UX Designer](<https://zinwave.in/careers>) | Remote (India eligible) | Not stated | Verified open |  |
+| Rbian Infotech Private Limited | [UI / UX Designer](<https://rbian.in/career>) | Rajkot, Gujarat (On-site) | 1-2 Years | Unconfirmed |  |
