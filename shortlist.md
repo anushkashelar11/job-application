@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-23 20:03:09 IST. Scheduled sweep. Failed. 0/9 batches, 56 boards read, 0 leads, 0 verified, 0 unconfirmed, 0 new listings.
+> 2026-12-24 00:00:01 IST. Scheduled sweep. Partial. 7/9 batches, 57 boards read, 14 leads, 2 verified, 1 unconfirmed, 3 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -334,3 +334,6 @@
 | Brainstorm Force | [UI/UX Designer (Web Design)](<https://brainstormforce.com/join/uiux-web-designer/>) | Remote (India eligible) | Not stated | Verified open |  |
 | Zinwave Innovations | [UX Designer](<https://zinwave.in/careers>) | Remote (India eligible) | Not stated | Verified open |  |
 | Rbian Infotech Private Limited | [UI / UX Designer](<https://rbian.in/career>) | Rajkot, Gujarat (On-site) | 1-2 Years | Unconfirmed |  |
+| ChainCraft Global | [Product Designer (AI UX)](<https://www.chaincraftglobal.com/careers>) | Remote (India) | Four or more years designing software products, with a portfolio that shows craft | Verified open |  |
+| InventionHill | [Product Designer](<https://www.inventionhill.com/careers/product-designer>) | Ahmedabad, India (On-site) | 4+ years of product design experience across web or mobile products. | Unconfirmed |  |
+| VAUG | [Product Designer](<https://www.vaug.in/careers/product-designer>) | India (Hybrid) | 4+ years in product design | Verified open |  |
