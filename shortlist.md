@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-24 16:00:03 IST. Scheduled sweep. Complete. 9/9 batches, 52 boards read, 23 leads, 3 verified, 1 unconfirmed, 4 new listings.
+> 2026-12-24 18:00:04 IST. Scheduled sweep. Partial. 3/9 batches, 57 boards read, 18 leads, 3 verified, 1 unconfirmed, 4 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -362,3 +362,7 @@
 | Zivra | [Product Designer](<https://getzivra.com/careers/product-designer>) | Amsterdam, Netherlands (Hybrid) | 3+ years designing digital products, with a portfolio showing shipped mobile work | Verified open |  |
 | JST CLICK | [UI/UX Designer](<https://jstclick.com/careers/ui-ux-designer>) | Bengaluru, Karnataka (On-site) | 1–3 years of UI/UX design experience (agency experience is a plus) | Verified open |  |
 | Corishta AI | [UI/UX Designer](<https://corishta.com/career/ui-ux-designer/>) | Pune or Mumbai, Maharashtra (Hybrid) | 3-6 years | Verified open |  |
+| JustJi | [UI/UX Designer (1–2 Years Experience)](<https://justji.com/careers/indore/ui-ux-designer-1-2-years>) | Indore, Madhya Pradesh, India | 1–2 years | Verified open |  |
+| Isomorph AI | [Founding Product Designer](<https://jobs.pyjamahr.com/isomorph/founding-product-designer>) | Bengaluru, Karnataka, India (In-office) | 3 - 10 years | Unconfirmed |  |
+| Coulomb AI | [UX Designer](<https://www.ycombinator.com/companies/coulomb-ai/jobs/Qtbm3xO-ux-designer>) | Bengaluru, India | 1+ years | Verified open |  |
+| Microsys | [UI/UX Designer](<https://www.microsys.in/careers/ui-ux-designer>) | Mumbai, India (Hybrid) | 3 - 6 years | Verified open |  |
