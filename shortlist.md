@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-24 08:06:58 IST. Scheduled sweep. Failed. 0/9 batches, 57 boards read, 0 leads, 0 verified, 0 unconfirmed, 0 new listings.
+> 2026-12-24 12:00:05 IST. Scheduled sweep. Complete. 9/9 batches, 57 boards read, 22 leads, 9 verified, 2 unconfirmed, 11 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -341,3 +341,14 @@
 | Softlance | [UI/UX Designer](<https://www.softlance.in/find-talent/>) | Chandigarh, India / Remote | Mid-level | Verified open |  |
 | DietOwl | [Product Designer](<https://dietowl.in/careers/>) | Remote (India eligible) | 3+ years designing consumer-facing products, ideally in health, fintech, or education | Verified open |  |
 | Cobox Technologies | [UI/UX Product Designer](<https://coboxtechnologies.com/careers/ui-ux-product-designer/>) | Ahmedabad, Gujarat (On-site) | 1–3 years. Must have 1+ year of UI/UX or product design experience. | Verified open |  |
+| Studio Antimatter | [UX/UI Designer](<https://studioantimatter.in/careers>) | Hyderabad, India (Hybrid) | Open to all experience levels | Verified open |  |
+| Dev Opus Pvt Ltd | [UI/UX Designer](<https://devopus.com/career/>) | Ahmedabad, India (On-site) | 2+ Years | Unconfirmed |  |
+| SmartFish Designs | [UI/UX Designer](<https://www.smartfish.co.in/careers-current-job-openings/ui-ux-designer-job-opening/>) | Ahmedabad, India | Minimum 6 months to 1 year experience as a UI/UX Designer or similar role along with website designing &amp; mobile app design experience | Verified open |  |
+| JustJi | [UI/UX Designer (Fresher)](<https://justji.com/careers/hyderabad/ui-ux-designer-fresher>) | Hyderabad, India | 0–1 year | Verified open |  |
+| JustJi | [UI/UX Designer (Fresher)](<https://justji.com/careers/chennai/ui-ux-designer-fresher>) | Chennai, India | 0–1 year | Verified open |  |
+| JustJi | [UI/UX Designer (1–2 Years Experience)](<https://justji.com/careers/mumbai/ui-ux-designer-1-2-years>) | Mumbai, India | 1–2 years | Verified open |  |
+| JustJi | [UI/UX Designer (1–2 Years Experience)](<https://justji.com/careers/hyderabad/ui-ux-designer-1-2-years>) | Hyderabad, India | 1–2 years | Verified open |  |
+| Samta Infotech | [UI/UX Designer](<https://samta.ai/careers/6903426499af6ac6ccbee544>) | Noida / Nagpur, India (Remote) | 3-5 Years | Verified open |  |
+| Digital Melon | [UI/UX Designer](<https://digitalmelon.co/careers/ui-ux-designer/>) | Dubai, UAE (Hybrid) | 3+ years designing digital products, ideally in an agency | Verified open |  |
+| RivoMind | [UI / UX Designer](<https://rivomind.com/careers>) | Bengaluru / Remote (India eligible) | Freshers Welcome | Verified open |  |
+| Startup77 | [UI/UX Designer](<https://startup77.com/careers/ui-ux-designer>) | Remote (India eligible) | 2–4 years | Unconfirmed |  |
