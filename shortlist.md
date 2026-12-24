@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-24 12:00:05 IST. Scheduled sweep. Complete. 9/9 batches, 57 boards read, 22 leads, 9 verified, 2 unconfirmed, 11 new listings.
+> 2026-12-24 14:02:54 IST. Scheduled sweep. Complete. 9/9 batches, 10 boards read, 21 leads, 4 verified, 2 unconfirmed, 6 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -352,3 +352,9 @@
 | Digital Melon | [UI/UX Designer](<https://digitalmelon.co/careers/ui-ux-designer/>) | Dubai, UAE (Hybrid) | 3+ years designing digital products, ideally in an agency | Verified open |  |
 | RivoMind | [UI / UX Designer](<https://rivomind.com/careers>) | Bengaluru / Remote (India eligible) | Freshers Welcome | Verified open |  |
 | Startup77 | [UI/UX Designer](<https://startup77.com/careers/ui-ux-designer>) | Remote (India eligible) | 2–4 years | Unconfirmed |  |
+| April by Azista | [UI/UX Designer](<https://www.april.azista.space/3816407529>) | Hyderabad, Telangana | 1–2 years of experience in UI/UX design or a similar role, with a strong portfolio showcasing relevant projects. | Unconfirmed |  |
+| YES IT Labs | [UI/UX Designer &amp; Video Editor](<https://www.yesitlabs.com/jobs/ui-ux-designer-video-editor-1-year-to-3-years-noida/>) | NSEZ, Noida, Uttar Pradesh | 1-3 Years | Unconfirmed |  |
+| Cyanous | [Mid-Level UX Designer](<https://www.cyanous.com/careers.php?page=5>) | Hyderabad, Telangana — On-site | Fresher (0–1 years) | Verified open |  |
+| brezel.ai | [UI/UX Designer](<https://brezel.ai/careers/ui-ux-designer>) | Berlin, Germany | 3+ years of professional UI/UX design experience | Verified open |  |
+| Clinikally | [Product Designer 1](<https://www.ycombinator.com/companies/clinikally/jobs/95pw0YY-product-designer-1>) | Gurugram, Haryana | 1 to 2 years of full-time product design experience (not including internships or freelance). | Verified open |  |
+| Gelai Infotech | [UI/UX Designer](<https://www.gelaiinfotech.com/career.html>) | Surat, Gujarat (On-site) | 1 Year | Verified open |  |
