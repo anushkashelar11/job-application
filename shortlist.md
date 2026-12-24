@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-24 02:00:01 IST. Scheduled sweep. Partial. 7/9 batches, 55 boards read, 10 leads, 4 verified, 0 unconfirmed, 4 new listings.
+> 2026-12-24 04:03:50 IST. Scheduled sweep. Failed. 0/9 batches, 57 boards read, 0 leads, 0 verified, 0 unconfirmed, 0 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
