@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-24 14:02:54 IST. Scheduled sweep. Complete. 9/9 batches, 10 boards read, 21 leads, 4 verified, 2 unconfirmed, 6 new listings.
+> 2026-12-24 16:00:03 IST. Scheduled sweep. Complete. 9/9 batches, 52 boards read, 23 leads, 3 verified, 1 unconfirmed, 4 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -358,3 +358,7 @@
 | brezel.ai | [UI/UX Designer](<https://brezel.ai/careers/ui-ux-designer>) | Berlin, Germany | 3+ years of professional UI/UX design experience | Verified open |  |
 | Clinikally | [Product Designer 1](<https://www.ycombinator.com/companies/clinikally/jobs/95pw0YY-product-designer-1>) | Gurugram, Haryana | 1 to 2 years of full-time product design experience (not including internships or freelance). | Verified open |  |
 | Gelai Infotech | [UI/UX Designer](<https://www.gelaiinfotech.com/career.html>) | Surat, Gujarat (On-site) | 1 Year | Verified open |  |
+| Manufex | [Product Designer](<https://www.manufex.io/careers>) | Bengaluru, India | Three or more years designing complex products for professional users | Unconfirmed |  |
+| Zivra | [Product Designer](<https://getzivra.com/careers/product-designer>) | Amsterdam, Netherlands (Hybrid) | 3+ years designing digital products, with a portfolio showing shipped mobile work | Verified open |  |
+| JST CLICK | [UI/UX Designer](<https://jstclick.com/careers/ui-ux-designer>) | Bengaluru, Karnataka (On-site) | 1–3 years of UI/UX design experience (agency experience is a plus) | Verified open |  |
+| Corishta AI | [UI/UX Designer](<https://corishta.com/career/ui-ux-designer/>) | Pune or Mumbai, Maharashtra (Hybrid) | 3-6 years | Verified open |  |
