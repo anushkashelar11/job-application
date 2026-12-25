@@ -1,6 +1,6 @@
 # Design job shortlist
 
-> 2026-12-25 08:02:18 IST. Scheduled sweep. Failed. 0/9 batches, 57 boards read, 0 leads, 0 verified, 0 unconfirmed, 0 new listings.
+> 2026-12-25 12:00:02 IST. Scheduled sweep. Complete. 9/9 batches, 55 boards read, 15 leads, 1 verified, 1 unconfirmed, 2 new listings.
 
 | Company | Role | Location | Required experience | Open status | Hiring post |
 | --- | --- | --- | --- | --- | --- |
@@ -366,3 +366,5 @@
 | Isomorph AI | [Founding Product Designer](<https://jobs.pyjamahr.com/isomorph/founding-product-designer>) | Bengaluru, Karnataka, India (In-office) | 3 - 10 years | Unconfirmed |  |
 | Coulomb AI | [UX Designer](<https://www.ycombinator.com/companies/coulomb-ai/jobs/Qtbm3xO-ux-designer>) | Bengaluru, India | 1+ years | Verified open |  |
 | Microsys | [UI/UX Designer](<https://www.microsys.in/careers/ui-ux-designer>) | Mumbai, India (Hybrid) | 3 - 6 years | Verified open |  |
+| Origin Infotech | [UI/UX Designer](<https://www.origininfotech.in/>) | Surat, Gujarat, India | Fresher, 1-2 Years | Unconfirmed |  |
+| DESENO | [UI/UX Designer](<https://deseno.co.in/careers/>) | Nashik / Mumbai, India | 2+ years in UI/UX or product design | Verified open |  |
